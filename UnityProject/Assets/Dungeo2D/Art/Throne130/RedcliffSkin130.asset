@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8294831aff4d4b4a87b28340dcdc013b, type: 3}
+  m_Name: RedcliffSkin130
+  m_EditorClassIdentifier: Assembly-CSharp::DungeoHero.TwoD.CharacterSkin2D
+  sourceFrames:
+  - {fileID: 21300000, guid: 3cfeb10cfd9c64c19a09bdeee24e31bb, type: 2}
+  - {fileID: 21300000, guid: 82ebb76d1e0634b4586b25f2d5be58b8, type: 2}
+  - {fileID: 21300000, guid: 3a3d52a71c3db4347a2c940600ccef7b, type: 2}
+  - {fileID: 21300000, guid: 00bcfd533e5e6406f9209a8af7291b27, type: 2}
+  - {fileID: 21300000, guid: 6486d6a65829244a8b9796f2319e0124, type: 2}
+  - {fileID: 21300000, guid: b5f7a4c4f585b4fc5868e58eca0d3bd2, type: 2}
+  - {fileID: 21300000, guid: a6a87a89c76ae488b8037a4175cf4a3d, type: 2}
+  - {fileID: 21300000, guid: c772087a7b02540099728db82eae572c, type: 2}
+  detailedFrames:
+  - {fileID: 21300000, guid: 3cfeb10cfd9c64c19a09bdeee24e31bb, type: 2}
+  - {fileID: 21300000, guid: 82ebb76d1e0634b4586b25f2d5be58b8, type: 2}
+  - {fileID: 21300000, guid: 3a3d52a71c3db4347a2c940600ccef7b, type: 2}
+  - {fileID: 21300000, guid: 00bcfd533e5e6406f9209a8af7291b27, type: 2}
+  - {fileID: 21300000, guid: 6486d6a65829244a8b9796f2319e0124, type: 2}
+  - {fileID: 21300000, guid: b5f7a4c4f585b4fc5868e58eca0d3bd2, type: 2}
+  - {fileID: 21300000, guid: a6a87a89c76ae488b8037a4175cf4a3d, type: 2}
+  - {fileID: 21300000, guid: c772087a7b02540099728db82eae572c, type: 2}
+  offsets:
+  - {x: 0, y: 0}
+  - {x: 0, y: 0}
+  - {x: 0, y: 0}
+  - {x: 0, y: 0}
+  - {x: 0, y: 0}
+  - {x: 0, y: 0}
+  - {x: 0, y: 0}
+  - {x: 0, y: 0}
+  scales:
+  - {x: 1, y: 1}
+  - {x: 1, y: 1}
+  - {x: 1, y: 1}
+  - {x: 1, y: 1}
+  - {x: 1, y: 1}
+  - {x: 1, y: 1}
+  - {x: 1, y: 1}
+  - {x: 1, y: 1}

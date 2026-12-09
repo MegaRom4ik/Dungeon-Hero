@@ -1,0 +1,832 @@
+fileFormatVersion: 2
+guid: 244b97ffbe65043f5a287045cb97cc9b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3058618865708762981
+    second: LightProps060_0
+  - first:
+      213: 612120511282951894
+    second: LightProps060_1
+  - first:
+      213: 8527661820560358082
+    second: LightProps060_2
+  - first:
+      213: 1795924471105837399
+    second: LightProps060_3
+  - first:
+      213: -7471343627036677852
+    second: LightProps060_4
+  - first:
+      213: -3563272545618276823
+    second: LightProps060_5
+  - first:
+      213: 6736060820370902112
+    second: LightProps060_6
+  - first:
+      213: 2245874975823025315
+    second: LightProps060_7
+  - first:
+      213: -1251420689038845459
+    second: LightProps060_8
+  - first:
+      213: 207267080788320655
+    second: LightProps060_9
+  - first:
+      213: -4893350571930478901
+    second: LightProps060_10
+  - first:
+      213: -1292960246213544558
+    second: LightProps060_11
+  - first:
+      213: -3340211763126769918
+    second: LightProps060_12
+  - first:
+      213: 5238446249516961372
+    second: LightProps060_13
+  - first:
+      213: -2516553064376005464
+    second: LightProps060_14
+  - first:
+      213: -1965794956937190449
+    second: LightProps060_15
+  - first:
+      213: -2925262431841991330
+    second: LightProps060_16
+  - first:
+      213: -2626458383812654297
+    second: LightProps060_17
+  - first:
+      213: 2677448879469247972
+    second: LightProps060_18
+  - first:
+      213: -4115620352337940644
+    second: LightProps060_19
+  - first:
+      213: 1654070544704146467
+    second: LightProps060_20
+  - first:
+      213: -2418146418730714538
+    second: LightProps060_21
+  - first:
+      213: -7705962877569466294
+    second: LightProps060_22
+  - first:
+      213: 1341315431451175516
+    second: LightProps060_23
+  - first:
+      213: 5097866856119146891
+    second: LightProps060_24
+  - first:
+      213: -4343944932370288261
+    second: LightProps060_25
+  - first:
+      213: -3583222078611159024
+    second: LightProps060_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LightProps060_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 383
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56701e137a5627a20800000000000000
+      internalID: 3058618865708762981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 183
+        width: 849
+        height: 821
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d630c2ac50be7800800000000000000
+      internalID: 612120511282951894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_2
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 858
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca392b8e37585670800000000000000
+      internalID: 8527661820560358082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_3
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 673
+        width: 277
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759d1bf8ac76ce810800000000000000
+      internalID: 1795924471105837399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_4
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 757
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429a99b5e84705890800000000000000
+      internalID: -7471343627036677852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_5
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 742
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e4580bf76bc8ec0800000000000000
+      internalID: -3563272545618276823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_6
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 717
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c42af70ab4b7d50800000000000000
+      internalID: 6736060820370902112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_7
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 729
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4dedf2463fa2f10800000000000000
+      internalID: 2245874975823025315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_8
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 719
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9d34d738f02aee0800000000000000
+      internalID: -1251420689038845459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_9
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 677
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f812504df4c50e200800000000000000
+      internalID: 207267080788320655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_10
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 629
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc611a6b493571cb0800000000000000
+      internalID: -4893350571930478901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_11
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 639
+        width: 13
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2957db7a18b7e0ee0800000000000000
+      internalID: -1292960246213544558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_12
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 631
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2076f30491f25a1d0800000000000000
+      internalID: -3340211763126769918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_13
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 247
+        width: 377
+        height: 412
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e8f650c13b2b840800000000000000
+      internalID: 5238446249516961372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_14
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 439
+        width: 369
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac827b3258631dd0800000000000000
+      internalID: -2516553064376005464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_15
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 613
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc32182e6e718b4e0800000000000000
+      internalID: -1965794956937190449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_16
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 425
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55434321516767d0800000000000000
+      internalID: -2925262431841991330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_17
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 412
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b0087f302fc8bd0800000000000000
+      internalID: -2626458383812654297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_18
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 391
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed3805f195382520800000000000000
+      internalID: 2677448879469247972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_19
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 35
+        width: 275
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f6784581162e6c0800000000000000
+      internalID: -4115620352337940644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_20
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 347
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c0782956074f610800000000000000
+      internalID: 1654070544704146467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_21
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 331
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a3ca0e4a4017ed0800000000000000
+      internalID: -2418146418730714538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_22
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 0
+        width: 357
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40002e379bee0590800000000000000
+      internalID: -7705962877569466294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_23
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 239
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5aa56f374f4d9210800000000000000
+      internalID: 1341315431451175516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_24
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 207
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89183f55e24fb640800000000000000
+      internalID: 5097866856119146891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_25
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 0
+        width: 377
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71f536691537b3c0800000000000000
+      internalID: -4343944932370288261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightProps060_26
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 79
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0188b051186d54ec0800000000000000
+      internalID: -3583222078611159024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LightProps060_0: 3058618865708762981
+      LightProps060_1: 612120511282951894
+      LightProps060_10: -4893350571930478901
+      LightProps060_11: -1292960246213544558
+      LightProps060_12: -3340211763126769918
+      LightProps060_13: 5238446249516961372
+      LightProps060_14: -2516553064376005464
+      LightProps060_15: -1965794956937190449
+      LightProps060_16: -2925262431841991330
+      LightProps060_17: -2626458383812654297
+      LightProps060_18: 2677448879469247972
+      LightProps060_19: -4115620352337940644
+      LightProps060_2: 8527661820560358082
+      LightProps060_20: 1654070544704146467
+      LightProps060_21: -2418146418730714538
+      LightProps060_22: -7705962877569466294
+      LightProps060_23: 1341315431451175516
+      LightProps060_24: 5097866856119146891
+      LightProps060_25: -4343944932370288261
+      LightProps060_26: -3583222078611159024
+      LightProps060_3: 1795924471105837399
+      LightProps060_4: -7471343627036677852
+      LightProps060_5: -3563272545618276823
+      LightProps060_6: 6736060820370902112
+      LightProps060_7: 2245874975823025315
+      LightProps060_8: -1251420689038845459
+      LightProps060_9: 207267080788320655
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
