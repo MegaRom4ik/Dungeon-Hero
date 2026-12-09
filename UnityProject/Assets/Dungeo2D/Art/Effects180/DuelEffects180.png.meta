@@ -1,0 +1,6682 @@
+fileFormatVersion: 2
+guid: b35adc1003af44b8783e8607ce3828cf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3334669655951010677
+    second: DuelEffects180_0
+  - first:
+      213: 4591865566170705617
+    second: DuelEffects180_1
+  - first:
+      213: 5032132740558465555
+    second: DuelEffects180_2
+  - first:
+      213: -3894050063979035509
+    second: DuelEffects180_3
+  - first:
+      213: 1053487072633103239
+    second: DuelEffects180_4
+  - first:
+      213: -3029426542799931472
+    second: DuelEffects180_5
+  - first:
+      213: 956528526491332657
+    second: DuelEffects180_6
+  - first:
+      213: -7704166302440144183
+    second: DuelEffects180_7
+  - first:
+      213: 3062800912975278123
+    second: DuelEffects180_8
+  - first:
+      213: 8781108255237194340
+    second: DuelEffects180_9
+  - first:
+      213: -5528044407455187051
+    second: DuelEffects180_10
+  - first:
+      213: 8710288594803780526
+    second: DuelEffects180_11
+  - first:
+      213: 9184200692891758405
+    second: DuelEffects180_12
+  - first:
+      213: -4293551286230495732
+    second: DuelEffects180_13
+  - first:
+      213: -6539790200742708746
+    second: DuelEffects180_14
+  - first:
+      213: -8787894330169810234
+    second: DuelEffects180_15
+  - first:
+      213: -2276286090888324630
+    second: DuelEffects180_16
+  - first:
+      213: -6653971050532471141
+    second: DuelEffects180_17
+  - first:
+      213: -2102655729190950107
+    second: DuelEffects180_18
+  - first:
+      213: -5066288314308455705
+    second: DuelEffects180_19
+  - first:
+      213: -4100027441749857284
+    second: DuelEffects180_20
+  - first:
+      213: -8803196804512913086
+    second: DuelEffects180_21
+  - first:
+      213: 4418639124890776582
+    second: DuelEffects180_22
+  - first:
+      213: 1392890468305478375
+    second: DuelEffects180_23
+  - first:
+      213: -4803126865725182191
+    second: DuelEffects180_24
+  - first:
+      213: 5118400890692439298
+    second: DuelEffects180_25
+  - first:
+      213: 6953926845891696276
+    second: DuelEffects180_26
+  - first:
+      213: -4057615458585658930
+    second: DuelEffects180_27
+  - first:
+      213: 7651127734896851324
+    second: DuelEffects180_28
+  - first:
+      213: 7574953967665492519
+    second: DuelEffects180_29
+  - first:
+      213: 3410383879942991083
+    second: DuelEffects180_30
+  - first:
+      213: -338690184747669403
+    second: DuelEffects180_31
+  - first:
+      213: -3476691826248029708
+    second: DuelEffects180_32
+  - first:
+      213: 6117264722504334629
+    second: DuelEffects180_33
+  - first:
+      213: 8717791260414261211
+    second: DuelEffects180_34
+  - first:
+      213: 6982801019938799652
+    second: DuelEffects180_35
+  - first:
+      213: -6816336803145537536
+    second: DuelEffects180_36
+  - first:
+      213: 8322658737294580111
+    second: DuelEffects180_37
+  - first:
+      213: -4303210110356764799
+    second: DuelEffects180_38
+  - first:
+      213: -155142246709769877
+    second: DuelEffects180_39
+  - first:
+      213: 1245631386914759239
+    second: DuelEffects180_40
+  - first:
+      213: -7032012298034518175
+    second: DuelEffects180_41
+  - first:
+      213: 5632233135465547840
+    second: DuelEffects180_42
+  - first:
+      213: -5192840073418306311
+    second: DuelEffects180_43
+  - first:
+      213: -6001933995899960367
+    second: DuelEffects180_44
+  - first:
+      213: -977569999339838526
+    second: DuelEffects180_45
+  - first:
+      213: -1741935500924933207
+    second: DuelEffects180_46
+  - first:
+      213: 4017208701274946912
+    second: DuelEffects180_47
+  - first:
+      213: -7953099720522359694
+    second: DuelEffects180_48
+  - first:
+      213: 6869789304414214327
+    second: DuelEffects180_49
+  - first:
+      213: 3646954453451596022
+    second: DuelEffects180_50
+  - first:
+      213: 2670257464407623001
+    second: DuelEffects180_51
+  - first:
+      213: 8839996531995594213
+    second: DuelEffects180_52
+  - first:
+      213: -414235864153811495
+    second: DuelEffects180_53
+  - first:
+      213: 6792627576285881255
+    second: DuelEffects180_54
+  - first:
+      213: 112848397065300846
+    second: DuelEffects180_55
+  - first:
+      213: 2170282396206860229
+    second: DuelEffects180_56
+  - first:
+      213: -4981090400226063100
+    second: DuelEffects180_57
+  - first:
+      213: 912278116014483181
+    second: DuelEffects180_58
+  - first:
+      213: 8572214400200732192
+    second: DuelEffects180_59
+  - first:
+      213: -7104363155166339357
+    second: DuelEffects180_60
+  - first:
+      213: 1569117404683040758
+    second: DuelEffects180_61
+  - first:
+      213: -78825613539958530
+    second: DuelEffects180_62
+  - first:
+      213: 7843932841802291789
+    second: DuelEffects180_63
+  - first:
+      213: 333978283317052571
+    second: DuelEffects180_64
+  - first:
+      213: 8260832943477103546
+    second: DuelEffects180_65
+  - first:
+      213: -5145904752512639353
+    second: DuelEffects180_66
+  - first:
+      213: 7106295414419932003
+    second: DuelEffects180_67
+  - first:
+      213: 3980453816092867886
+    second: DuelEffects180_68
+  - first:
+      213: 7569667402434733088
+    second: DuelEffects180_69
+  - first:
+      213: 5525045579427560584
+    second: DuelEffects180_70
+  - first:
+      213: -9033500392792637117
+    second: DuelEffects180_71
+  - first:
+      213: 1565458139313351482
+    second: DuelEffects180_72
+  - first:
+      213: -4634496537604498320
+    second: DuelEffects180_73
+  - first:
+      213: -4931439357648936100
+    second: DuelEffects180_74
+  - first:
+      213: 480025922444804862
+    second: DuelEffects180_75
+  - first:
+      213: -526591738048141140
+    second: DuelEffects180_76
+  - first:
+      213: -342121569844483360
+    second: DuelEffects180_77
+  - first:
+      213: -8165163071365391491
+    second: DuelEffects180_78
+  - first:
+      213: 805063783987426480
+    second: DuelEffects180_79
+  - first:
+      213: 5170507977560522136
+    second: DuelEffects180_80
+  - first:
+      213: 9007702386899394572
+    second: DuelEffects180_81
+  - first:
+      213: -8032959087200326972
+    second: DuelEffects180_82
+  - first:
+      213: -5416966881751565824
+    second: DuelEffects180_83
+  - first:
+      213: -4898359147911806465
+    second: DuelEffects180_84
+  - first:
+      213: -7229430032715521884
+    second: DuelEffects180_85
+  - first:
+      213: 4091361273934032592
+    second: DuelEffects180_86
+  - first:
+      213: -9210227222396227486
+    second: DuelEffects180_87
+  - first:
+      213: -8554384791629809677
+    second: DuelEffects180_88
+  - first:
+      213: -3311312633986896804
+    second: DuelEffects180_89
+  - first:
+      213: 1091230776413885732
+    second: DuelEffects180_90
+  - first:
+      213: 2773068476813060890
+    second: DuelEffects180_91
+  - first:
+      213: -9141868468794476487
+    second: DuelEffects180_92
+  - first:
+      213: 3224723700231583134
+    second: DuelEffects180_93
+  - first:
+      213: -8754175452482008525
+    second: DuelEffects180_94
+  - first:
+      213: -3128277740440573170
+    second: DuelEffects180_95
+  - first:
+      213: -710691105932214360
+    second: DuelEffects180_96
+  - first:
+      213: 5637639831009226321
+    second: DuelEffects180_97
+  - first:
+      213: 1785594640407839932
+    second: DuelEffects180_98
+  - first:
+      213: -1818508931949052336
+    second: DuelEffects180_99
+  - first:
+      213: -6714448352149872708
+    second: DuelEffects180_100
+  - first:
+      213: -8145608676198624040
+    second: DuelEffects180_101
+  - first:
+      213: 2356697354638689764
+    second: DuelEffects180_102
+  - first:
+      213: -8166898860275781421
+    second: DuelEffects180_103
+  - first:
+      213: 7281926836640837600
+    second: DuelEffects180_104
+  - first:
+      213: 8014310209232125431
+    second: DuelEffects180_105
+  - first:
+      213: -8151734799663339550
+    second: DuelEffects180_106
+  - first:
+      213: -4718742782731693600
+    second: DuelEffects180_107
+  - first:
+      213: 2453086154464438066
+    second: DuelEffects180_108
+  - first:
+      213: 2089557200224561635
+    second: DuelEffects180_109
+  - first:
+      213: -2102863618012909179
+    second: DuelEffects180_110
+  - first:
+      213: 5483835341565288373
+    second: DuelEffects180_111
+  - first:
+      213: 5120754982917293545
+    second: DuelEffects180_112
+  - first:
+      213: -1485725888443031616
+    second: DuelEffects180_113
+  - first:
+      213: -4438620304686066840
+    second: DuelEffects180_114
+  - first:
+      213: -7399466687848883990
+    second: DuelEffects180_115
+  - first:
+      213: 2158204183457176037
+    second: DuelEffects180_116
+  - first:
+      213: -4148335971610981161
+    second: DuelEffects180_117
+  - first:
+      213: 2126448632923102642
+    second: DuelEffects180_118
+  - first:
+      213: 6842935913567388052
+    second: DuelEffects180_119
+  - first:
+      213: -5045250293839556413
+    second: DuelEffects180_120
+  - first:
+      213: -8958741773735555479
+    second: DuelEffects180_121
+  - first:
+      213: -2823615767657574185
+    second: DuelEffects180_122
+  - first:
+      213: -3887353231769351111
+    second: DuelEffects180_123
+  - first:
+      213: -5130863819133387219
+    second: DuelEffects180_124
+  - first:
+      213: -9138979774389991952
+    second: DuelEffects180_125
+  - first:
+      213: -6901187773196277352
+    second: DuelEffects180_126
+  - first:
+      213: 76281301856376807
+    second: DuelEffects180_127
+  - first:
+      213: -4963909895694141894
+    second: DuelEffects180_128
+  - first:
+      213: 8861573687125350227
+    second: DuelEffects180_129
+  - first:
+      213: 7147108920831778273
+    second: DuelEffects180_130
+  - first:
+      213: 5572153211284249495
+    second: DuelEffects180_131
+  - first:
+      213: -762550615354047283
+    second: DuelEffects180_132
+  - first:
+      213: -8993462876503554485
+    second: DuelEffects180_133
+  - first:
+      213: 5526423314173956062
+    second: DuelEffects180_134
+  - first:
+      213: -8841062825195525251
+    second: DuelEffects180_135
+  - first:
+      213: -3814727057706438841
+    second: DuelEffects180_136
+  - first:
+      213: 7847282393686208884
+    second: DuelEffects180_137
+  - first:
+      213: -7551923094217253477
+    second: DuelEffects180_138
+  - first:
+      213: -2113615318954364284
+    second: DuelEffects180_139
+  - first:
+      213: 2947150919581157576
+    second: DuelEffects180_140
+  - first:
+      213: -5871789852830897840
+    second: DuelEffects180_141
+  - first:
+      213: 8725030620307290303
+    second: DuelEffects180_142
+  - first:
+      213: 3185720321265302346
+    second: DuelEffects180_143
+  - first:
+      213: -7019082668332458955
+    second: DuelEffects180_144
+  - first:
+      213: 8637775449667133759
+    second: DuelEffects180_145
+  - first:
+      213: 6755861639264584253
+    second: DuelEffects180_146
+  - first:
+      213: -5026593726757920260
+    second: DuelEffects180_147
+  - first:
+      213: -5036990292669707002
+    second: DuelEffects180_148
+  - first:
+      213: 8641649870812294360
+    second: DuelEffects180_149
+  - first:
+      213: 1402088390983376766
+    second: DuelEffects180_150
+  - first:
+      213: -2367593227646605839
+    second: DuelEffects180_151
+  - first:
+      213: -8664464500473961786
+    second: DuelEffects180_152
+  - first:
+      213: 8592311767810451137
+    second: DuelEffects180_153
+  - first:
+      213: -4891386360975105525
+    second: DuelEffects180_154
+  - first:
+      213: 7245026959568451140
+    second: DuelEffects180_155
+  - first:
+      213: -5144799614260045551
+    second: DuelEffects180_156
+  - first:
+      213: -5248447029576233004
+    second: DuelEffects180_157
+  - first:
+      213: 1774009224943295323
+    second: DuelEffects180_158
+  - first:
+      213: -598245626687100005
+    second: DuelEffects180_159
+  - first:
+      213: -3190928016851620713
+    second: DuelEffects180_160
+  - first:
+      213: 52193456515183214
+    second: DuelEffects180_161
+  - first:
+      213: -8643365921445010430
+    second: DuelEffects180_162
+  - first:
+      213: -5487173304080466056
+    second: DuelEffects180_163
+  - first:
+      213: -1780236075208449715
+    second: DuelEffects180_164
+  - first:
+      213: -8295718308305873802
+    second: DuelEffects180_165
+  - first:
+      213: -1622872608074608239
+    second: DuelEffects180_166
+  - first:
+      213: 7572368269554225603
+    second: DuelEffects180_167
+  - first:
+      213: 1288123910272814222
+    second: DuelEffects180_168
+  - first:
+      213: 6375937230331292289
+    second: DuelEffects180_169
+  - first:
+      213: 3130190002224942186
+    second: DuelEffects180_170
+  - first:
+      213: -7667549843309417857
+    second: DuelEffects180_171
+  - first:
+      213: -1970172716082282801
+    second: DuelEffects180_172
+  - first:
+      213: -6694093695139004863
+    second: DuelEffects180_173
+  - first:
+      213: -6283849479285802551
+    second: DuelEffects180_174
+  - first:
+      213: -2595916250470647990
+    second: DuelEffects180_175
+  - first:
+      213: 5278810866313276005
+    second: DuelEffects180_176
+  - first:
+      213: -7449887319668450598
+    second: DuelEffects180_177
+  - first:
+      213: -6978266379539607897
+    second: DuelEffects180_178
+  - first:
+      213: -5385719213083695700
+    second: DuelEffects180_179
+  - first:
+      213: 8018714014542384869
+    second: DuelEffects180_180
+  - first:
+      213: 7874882263179754825
+    second: DuelEffects180_181
+  - first:
+      213: -8797889433772570111
+    second: DuelEffects180_182
+  - first:
+      213: -8212268187279573702
+    second: DuelEffects180_183
+  - first:
+      213: 3123754150440705319
+    second: DuelEffects180_184
+  - first:
+      213: -5308113909249221612
+    second: DuelEffects180_185
+  - first:
+      213: 860055252935047725
+    second: DuelEffects180_186
+  - first:
+      213: -408457740250988471
+    second: DuelEffects180_187
+  - first:
+      213: -3165248674160259478
+    second: DuelEffects180_188
+  - first:
+      213: -2999183857214709264
+    second: DuelEffects180_189
+  - first:
+      213: -1827761251125288749
+    second: DuelEffects180_190
+  - first:
+      213: 3030207303839758039
+    second: DuelEffects180_191
+  - first:
+      213: -3643941949598574086
+    second: DuelEffects180_192
+  - first:
+      213: 2660273216023500057
+    second: DuelEffects180_193
+  - first:
+      213: -8823354081880632182
+    second: DuelEffects180_194
+  - first:
+      213: 8372243400279830756
+    second: DuelEffects180_195
+  - first:
+      213: 817891801278360302
+    second: DuelEffects180_196
+  - first:
+      213: 5756513656123037881
+    second: DuelEffects180_197
+  - first:
+      213: 8026332428712723084
+    second: DuelEffects180_198
+  - first:
+      213: 2955018581218466633
+    second: DuelEffects180_199
+  - first:
+      213: 7857759632136352468
+    second: DuelEffects180_200
+  - first:
+      213: 5454654691820525948
+    second: DuelEffects180_201
+  - first:
+      213: -2824173197219577188
+    second: DuelEffects180_202
+  - first:
+      213: -4595241472098732635
+    second: DuelEffects180_203
+  - first:
+      213: -6149085786246869053
+    second: DuelEffects180_204
+  - first:
+      213: 7070136384474898230
+    second: DuelEffects180_205
+  - first:
+      213: 1407650492560702474
+    second: DuelEffects180_206
+  - first:
+      213: 6064566061137027572
+    second: DuelEffects180_207
+  - first:
+      213: 6656582847111418446
+    second: DuelEffects180_208
+  - first:
+      213: 4722417193882111828
+    second: DuelEffects180_209
+  - first:
+      213: 5206424773523947625
+    second: DuelEffects180_210
+  - first:
+      213: 740337965096768704
+    second: DuelEffects180_211
+  - first:
+      213: 3893001351136722944
+    second: DuelEffects180_212
+  - first:
+      213: 7154055637546811320
+    second: DuelEffects180_213
+  - first:
+      213: 3907300563636875487
+    second: DuelEffects180_214
+  - first:
+      213: 6867796418385368166
+    second: DuelEffects180_215
+  - first:
+      213: -9200396542550765835
+    second: DuelEffects180_216
+  - first:
+      213: -6469823991574540256
+    second: DuelEffects180_217
+  - first:
+      213: 2738722491136979415
+    second: DuelEffects180_218
+  - first:
+      213: -8450005071806158190
+    second: DuelEffects180_219
+  - first:
+      213: -1260704401634475674
+    second: DuelEffects180_220
+  - first:
+      213: 3283233039843962575
+    second: DuelEffects180_221
+  - first:
+      213: -2850459371658071040
+    second: DuelEffects180_222
+  - first:
+      213: -7348894044513907485
+    second: DuelEffects180_223
+  - first:
+      213: 8430665830816027169
+    second: DuelEffects180_224
+  - first:
+      213: 1734110172987597297
+    second: DuelEffects180_225
+  - first:
+      213: 7938944360860130519
+    second: DuelEffects180_226
+  - first:
+      213: 3358597653931299373
+    second: DuelEffects180_227
+  - first:
+      213: 2010865274540831816
+    second: DuelEffects180_228
+  - first:
+      213: -4045386590158308882
+    second: DuelEffects180_229
+  - first:
+      213: -1822697409542171176
+    second: DuelEffects180_230
+  - first:
+      213: 2449566109941441088
+    second: DuelEffects180_231
+  - first:
+      213: -8050639576103468381
+    second: DuelEffects180_232
+  - first:
+      213: -5591648712131795482
+    second: DuelEffects180_233
+  - first:
+      213: 111310754342040529
+    second: DuelEffects180_234
+  - first:
+      213: 7178489944197351921
+    second: DuelEffects180_235
+  - first:
+      213: -8205530540025822188
+    second: DuelEffects180_236
+  - first:
+      213: -879583004500876264
+    second: DuelEffects180_237
+  - first:
+      213: 2313460229989922195
+    second: DuelEffects180_238
+  - first:
+      213: -8303658105921415360
+    second: DuelEffects180_239
+  - first:
+      213: 1394628074850538732
+    second: DuelEffects180_240
+  - first:
+      213: 3349485964528272305
+    second: DuelEffects180_241
+  - first:
+      213: -1100240364608857542
+    second: DuelEffects180_242
+  - first:
+      213: -2723657745501073805
+    second: DuelEffects180_243
+  - first:
+      213: -7875242320884816187
+    second: DuelEffects180_244
+  - first:
+      213: 6665560668272115545
+    second: DuelEffects180_245
+  - first:
+      213: -910080343771049861
+    second: DuelEffects180_246
+  - first:
+      213: -6968532183130706097
+    second: DuelEffects180_247
+  - first:
+      213: -3129533181762515180
+    second: DuelEffects180_248
+  - first:
+      213: 4835674223206194572
+    second: DuelEffects180_249
+  - first:
+      213: -1504463852140301171
+    second: DuelEffects180_250
+  - first:
+      213: 230953202956435722
+    second: DuelEffects180_251
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DuelEffects180_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 874
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8414c1ad9fd8b1d0800000000000000
+      internalID: -3334669655951010677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_1
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 854
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dee3f7576599bf30800000000000000
+      internalID: 4591865566170705617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_2
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 864
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31aa99fe01ab5d540800000000000000
+      internalID: 5032132740558465555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_3
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 676
+        width: 172
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8441fe291e85f9c0800000000000000
+      internalID: -3894050063979035509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_4
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 852
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78323c339ecbe9e00800000000000000
+      internalID: 1053487072633103239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_5
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 836
+        width: 75
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b735432c9055f5d0800000000000000
+      internalID: -3029426542799931472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_6
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 749
+        width: 181
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1303b0f70a5464d00800000000000000
+      internalID: 956528526491332657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_7
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 757
+        width: 200
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2458cf09d451590800000000000000
+      internalID: -7704166302440144183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_8
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 779
+        width: 131
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2032a3f331418a20800000000000000
+      internalID: 3062800912975278123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_9
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 874
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 462c9af0f63ccd970800000000000000
+      internalID: 8781108255237194340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_10
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 793
+        width: 67
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f7c0776e07843b0800000000000000
+      internalID: -5528044407455187051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_11
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 870
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab6a60f35921e870800000000000000
+      internalID: 8710288594803780526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_12
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 813
+        width: 32
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fa5b5ced5d47f70800000000000000
+      internalID: 9184200692891758405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_13
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 842
+        width: 48
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e4f477add3a64c0800000000000000
+      internalID: -4293551286230495732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_14
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 797
+        width: 50
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f97623367ffd35a0800000000000000
+      internalID: -6539790200742708746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_15
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 674
+        width: 188
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c22f8ebaa02b0680800000000000000
+      internalID: -8787894330169810234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_16
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 838
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae950715cd10960e0800000000000000
+      internalID: -2276286090888324630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_17
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 833
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e7743759858a3a0800000000000000
+      internalID: -6653971050532471141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_18
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 773
+        width: 116
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b22a031cdd1d2e0800000000000000
+      internalID: -2102655729190950107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_19
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 819
+        width: 96
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e29ee7de9de0b9b0800000000000000
+      internalID: -5066288314308455705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_20
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 858
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb652db3c6c917c0800000000000000
+      internalID: -4100027441749857284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_21
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 827
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249672bc523c4d580800000000000000
+      internalID: -8803196804512913086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_22
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 826
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604f1c58fd8225d30800000000000000
+      internalID: 4418639124890776582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_23
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 769
+        width: 52
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e22066408a845310800000000000000
+      internalID: 1392890468305478375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_24
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 773
+        width: 64
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11fa05d409dd75db0800000000000000
+      internalID: -4803126865725182191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 829
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d04cbdd76380740800000000000000
+      internalID: 5118400890692439298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 717
+        width: 104
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4965d637f9f418060800000000000000
+      internalID: 6953926845891696276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_27
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 823
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec93ed31d3470b7c0800000000000000
+      internalID: -4057615458585658930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_28
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 825
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c797aa133244e2a60800000000000000
+      internalID: 7651127734896851324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_29
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 827
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72233a0ff74af1960800000000000000
+      internalID: 7574953967665492519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_30
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 824
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec68bfd11e145f20800000000000000
+      internalID: 3410383879942991083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_31
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 805
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5682439421bbc4bf0800000000000000
+      internalID: -338690184747669403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_32
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 805
+        width: 9
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f96bfe443f40cfc0800000000000000
+      internalID: -3476691826248029708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_33
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 824
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d36edbad3e4e450800000000000000
+      internalID: 6117264722504334629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_34
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 819
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd73ff666f0dbf870800000000000000
+      internalID: 8717791260414261211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_35
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 823
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42000baf784e7e060800000000000000
+      internalID: 6982801019938799652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_36
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 751
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008a613cac18761a0800000000000000
+      internalID: -6816336803145537536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_37
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 823
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f899e37b606008370800000000000000
+      internalID: 8322658737294580111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_38
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 790
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187c05a343de744c0800000000000000
+      internalID: -4303210110356764799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_39
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 721
+        width: 108
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b694537d2f2d8ddf0800000000000000
+      internalID: -155142246709769877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_40
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 805
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742a122952f594110800000000000000
+      internalID: 1245631386914759239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_41
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 824
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16769777216496e90800000000000000
+      internalID: -7032012298034518175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_42
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 819
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048cb932236b92e40800000000000000
+      internalID: 5632233135465547840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_43
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 802
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc0d7057735fe7b0800000000000000
+      internalID: -5192840073418306311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_44
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 761
+        width: 47
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3ca0194d8d4bca0800000000000000
+      internalID: -6001933995899960367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_45
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 836
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c32546d349fe62f0800000000000000
+      internalID: -977569999339838526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_46
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 821
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab2abd14e663d7e0800000000000000
+      internalID: -1741935500924933207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_47
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 795
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06df91c970effb730800000000000000
+      internalID: 4017208701274946912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_48
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 819
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c910701f9e0a190800000000000000
+      internalID: -7953099720522359694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_49
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 838
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8136389f4665f50800000000000000
+      internalID: 6869789304414214327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_50
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 837
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0e206c0c59c9230800000000000000
+      internalID: 3646954453451596022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_51
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 805
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9550ad82409ae0520800000000000000
+      internalID: 2670257464407623001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_52
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 803
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed4841720afdaa70800000000000000
+      internalID: 8839996531995594213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_53
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 807
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d592ef1da6504af0800000000000000
+      internalID: -414235864153811495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_54
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 821
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3ea00bac2444e50800000000000000
+      internalID: 6792627576285881255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_55
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 801
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bac8ce40be09100800000000000000
+      internalID: 112848397065300846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_56
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 789
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7813837546e1e10800000000000000
+      internalID: 2170282396206860229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_57
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 781
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40dca640cac9fdab0800000000000000
+      internalID: -4981090400226063100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_58
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 789
+        width: 48
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6e761fc1019ac00800000000000000
+      internalID: 912278116014483181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_59
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 789
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ee376549f96f670800000000000000
+      internalID: 8572214400200732192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_60
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 813
+        width: 15
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eedfe4d95b386d90800000000000000
+      internalID: -7104363155166339357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_61
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 795
+        width: 49
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7f30d47ff96c510800000000000000
+      internalID: 1569117404683040758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_62
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 819
+        width: 42
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0afb9a584f7eef0800000000000000
+      internalID: -78825613539958530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_63
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 789
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a55a55c5f3bdc60800000000000000
+      internalID: 7843932841802291789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_64
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 811
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94cecbaa7782a400800000000000000
+      internalID: 333978283317052571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_65
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 813
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb1cc85bcf54a270800000000000000
+      internalID: 8260832943477103546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_66
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 821
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e5d7a44e21698b0800000000000000
+      internalID: -5145904752512639353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_67
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 836
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363cc755702ae9260800000000000000
+      internalID: 7106295414419932003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_68
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 769
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d301908a96d3730800000000000000
+      internalID: 3980453816092867886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_69
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 795
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024e9fd856cdc0960800000000000000
+      internalID: 7569667402434733088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_70
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 789
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c3f997ea7ecac40800000000000000
+      internalID: 5525045579427560584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_71
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 745
+        width: 61
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3414e39114f82a280800000000000000
+      internalID: -9033500392792637117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_72
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 805
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b248032ef99b510800000000000000
+      internalID: 1565458139313351482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_73
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 805
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c5e4324f5feafb0800000000000000
+      internalID: -4634496537604498320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_74
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 821
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5364f73802009bb0800000000000000
+      internalID: -4931439357648936100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_75
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 825
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef24d4e780569a600800000000000000
+      internalID: 480025922444804862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_76
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 781
+        width: 54
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca82cffaa9b21b8f0800000000000000
+      internalID: -526591738048141140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_77
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 815
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eaab6fae3a804bf0800000000000000
+      internalID: -342121569844483360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_78
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 799
+        width: 35
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7bd02e82738fae80800000000000000
+      internalID: -8165163071365391491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_79
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 805
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b43a120f392c2b00800000000000000
+      internalID: 805063783987426480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_80
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 825
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d71de6c9551c740800000000000000
+      internalID: 5170507977560522136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_81
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 807
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00a3959899c10d70800000000000000
+      internalID: 9007702386899394572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_82
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 765
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4caad284542358090800000000000000
+      internalID: -8032959087200326972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_83
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 779
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a7425425113d4b0800000000000000
+      internalID: -5416966881751565824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_84
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 777
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff18e6ebe48850cb0800000000000000
+      internalID: -4898359147911806465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_85
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 775
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0637b30b7ebab90800000000000000
+      internalID: -7229430032715521884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_86
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 771
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dea0a4d66f67c830800000000000000
+      internalID: 4091361273934032592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_87
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 773
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260b07c9323be2080800000000000000
+      internalID: -9210227222396227486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_88
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 768
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7b6e6ea58b84980800000000000000
+      internalID: -8554384791629809677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_89
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 781
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ca2f614badb02d0800000000000000
+      internalID: -3311312633986896804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_90
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 773
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4259f1c0c94d42f00800000000000000
+      internalID: 1091230776413885732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_91
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 751
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ba64a561beb7620800000000000000
+      internalID: 2773068476813060890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_92
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 757
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9383926301f812180800000000000000
+      internalID: -9141868468794476487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_93
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 743
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95361bbe1580cc20800000000000000
+      internalID: 3224723700231583134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_94
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 743
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a8d5dbecbe28680800000000000000
+      internalID: -8754175452482008525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_95
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 410
+        width: 905
+        height: 361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b274a28ff1694d0800000000000000
+      internalID: -3128277740440573170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_96
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 756
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af71ed543e1326f0800000000000000
+      internalID: -710691105932214360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_97
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 757
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ee5ea8e8bec3e40800000000000000
+      internalID: 5637639831009226321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_98
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 692
+        width: 48
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4c95e6dd4b7c810800000000000000
+      internalID: 1785594640407839932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_99
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 741
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e3d42e2cb53c6e0800000000000000
+      internalID: -1818508931949052336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_100
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 739
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf56636ccc71d2a0800000000000000
+      internalID: -6714448352149872708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_101
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 741
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d457d7f01cf4fe80800000000000000
+      internalID: -8145608676198624040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_102
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 709
+        width: 46
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5875af1cba4b020800000000000000
+      internalID: 2356697354638689764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_103
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 715
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d038b4b1c859ae80800000000000000
+      internalID: -8166898860275781421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_104
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 733
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef6c5a60e99e0560800000000000000
+      internalID: 7281926836640837600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_105
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 743
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd31157cac883f60800000000000000
+      internalID: 8014310209232125431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_106
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 723
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e760e2b3683fde80800000000000000
+      internalID: -8151734799663339550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_107
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 700
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1d6d8a078a38eb0800000000000000
+      internalID: -4718742782731693600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_108
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 711
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23728484cdc1b0220800000000000000
+      internalID: 2453086154464438066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_109
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 715
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9ae31e3399ffc10800000000000000
+      internalID: 2089557200224561635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_110
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 703
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5817f3d4ea021d2e0800000000000000
+      internalID: -2102863618012909179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_111
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 712
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf5bb4403f7a1c40800000000000000
+      internalID: 5483835341565288373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_112
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 694
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5c89aa683901740800000000000000
+      internalID: 5120754982917293545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_113
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 487
+        width: 459
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf50c91d24a16be0800000000000000
+      internalID: -1485725888443031616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_114
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 715
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863d956895ad662c0800000000000000
+      internalID: -4438620304686066840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_115
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 713
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae85e6f5040df4990800000000000000
+      internalID: -7399466687848883990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_116
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 707
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e91abb254b73fd10800000000000000
+      internalID: 2158204183457176037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_117
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 695
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc0723a9662e66c0800000000000000
+      internalID: -4148335971610981161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_118
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 704
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd1f76e3c9a28d10800000000000000
+      internalID: 2126448632923102642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_119
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 660
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49182fc35fdf6fe50800000000000000
+      internalID: 6842935913567388052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_120
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 696
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c012c0b69babf9b0800000000000000
+      internalID: -5045250293839556413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_121
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 684
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e0a0e72d72ca380800000000000000
+      internalID: -8958741773735555479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_122
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 676
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d014926b6080d8d0800000000000000
+      internalID: -2823615767657574185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_123
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 684
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ccbefe4d85d0ac0800000000000000
+      internalID: -3887353231769351111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_124
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 364
+        width: 428
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e76ad7a828bc8b0800000000000000
+      internalID: -5130863819133387219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_125
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 640
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5410ac052db2180800000000000000
+      internalID: -9138979774389991952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_126
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 612
+        width: 34
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899ed5ac84e0a30a0800000000000000
+      internalID: -6901187773196277352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_127
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 567
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7572c90710f0100800000000000000
+      internalID: 76281301856376807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_128
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 569
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36ba12ff36ac1bb0800000000000000
+      internalID: -4963909895694141894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_129
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 513
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3571e0c5152aafa70800000000000000
+      internalID: 8861573687125350227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_130
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 519
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed143d42b1af2360800000000000000
+      internalID: 7147108920831778273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_131
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 495
+        width: 58
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b56a8b2d3445d40800000000000000
+      internalID: 5572153211284249495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_132
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 459
+        width: 45
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc401986140ea65f0800000000000000
+      internalID: -762550615354047283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_133
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 515
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46c759c92dc03380800000000000000
+      internalID: -8993462876503554485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_134
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 497
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf86c759bcc1bc40800000000000000
+      internalID: 5526423314173956062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_135
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 496
+        width: 48
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b2f43d33c3e4580800000000000000
+      internalID: -8841062825195525251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_136
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 0
+        width: 447
+        height: 533
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f265ac3fd5f0bc0800000000000000
+      internalID: -3814727057706438841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_137
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 483
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471f7d7a2c527ec60800000000000000
+      internalID: 7847282393686208884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_138
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 521
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d9c1625fd223790800000000000000
+      internalID: -7551923094217253477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_139
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 501
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482b6e9d01eeaa2e0800000000000000
+      internalID: -2113615318954364284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_140
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 515
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8c91d852266e820800000000000000
+      internalID: 2947150919581157576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_141
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 498
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059654a2d36338ea0800000000000000
+      internalID: -5871789852830897840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_142
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 481
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb872d93f19851970800000000000000
+      internalID: 8725030620307290303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_143
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 473
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4bf2c6e0c3f53c20800000000000000
+      internalID: 3185720321265302346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_144
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 0
+        width: 491
+        height: 516
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c51f87085379e90800000000000000
+      internalID: -7019082668332458955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_145
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 479
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31effea10b8fd770800000000000000
+      internalID: 8637775449667133759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_146
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 494
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32cd08ed54a1cd50800000000000000
+      internalID: 6755861639264584253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_147
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 501
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1236633a3fd3ab0800000000000000
+      internalID: -5026593726757920260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_148
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 507
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60dc4541404091ab0800000000000000
+      internalID: -5036990292669707002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_149
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 497
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc2117a5ce4de770800000000000000
+      internalID: 8641649870812294360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_150
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 501
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f534886f7357310800000000000000
+      internalID: 1402088390983376766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_151
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 501
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5e085e08e942fd0800000000000000
+      internalID: -2367593227646605839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_152
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 461
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c264407173a1c780800000000000000
+      internalID: -8664464500473961786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_153
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 483
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c620cf57060e3770800000000000000
+      internalID: 8592311767810451137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_154
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 469
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0263e6350e4e1cb0800000000000000
+      internalID: -4891386360975105525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_155
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 440
+        width: 43
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446b43942a18b8460800000000000000
+      internalID: 7245026959568451140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_156
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 432
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119967752000a98b0800000000000000
+      internalID: -5144799614260045551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_157
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 491
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df87abeb35c927b0800000000000000
+      internalID: -5248447029576233004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_158
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 489
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bd201bdfb8e9810800000000000000
+      internalID: 1774009224943295323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_159
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 483
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b62eca5ca92b7f0800000000000000
+      internalID: -598245626687100005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_160
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 467
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ca7bbffdb87b3d0800000000000000
+      internalID: -3190928016851620713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_161
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 473
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62ff231cad69b000800000000000000
+      internalID: 52193456515183214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_162
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 446
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204ad8c2d789c0880800000000000000
+      internalID: -8643365921445010430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_163
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 366
+        height: 474
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ff645c3f4a9d3b0800000000000000
+      internalID: -5487173304080466056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_164
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 460
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d416dd0c8b45b47e0800000000000000
+      internalID: -1780236075208449715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_165
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 440
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67459b4b620bfdc80800000000000000
+      internalID: -8295718308305873802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_166
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 473
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191500816f56a79e0800000000000000
+      internalID: -1622872608074608239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_167
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 462
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1183f22d4761960800000000000000
+      internalID: 7572368269554225603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_168
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 457
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c8f722fd550e110800000000000000
+      internalID: 1288123910272814222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_169
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 465
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18aa51c3121eb7850800000000000000
+      internalID: 6375937230331292289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_170
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 467
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cc81af83ba07b20800000000000000
+      internalID: 3130190002224942186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_171
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 473
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7aa0fbba04679590800000000000000
+      internalID: -7667549843309417857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_172
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 426
+        width: 17
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcebfb76a5a88a4e0800000000000000
+      internalID: -1970172716082282801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_173
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 467
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ebe08404dc913a0800000000000000
+      internalID: -6694093695139004863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_174
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 390
+        width: 104
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9752d11384bc8a0800000000000000
+      internalID: -6283849479285802551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_175
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 467
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4778088ce379fbd0800000000000000
+      internalID: -2595916250470647990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_176
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 0
+        width: 427
+        height: 473
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a231bb38a124940800000000000000
+      internalID: 5278810866313276005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_177
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 457
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada997634feac9890800000000000000
+      internalID: -7449887319668450598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_178
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 453
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae8d7343b7382f90800000000000000
+      internalID: -6978266379539607897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_179
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 473
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5662419e41245b0800000000000000
+      internalID: -5385719213083695700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_180
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 469
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eece3849e1384f60800000000000000
+      internalID: 8018714014542384869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_181
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 457
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d7ad802b3394d60800000000000000
+      internalID: 7874882263179754825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_182
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 469
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ac2d65c2e97e580800000000000000
+      internalID: -8797889433772570111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_183
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 469
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3db5f81899280e80800000000000000
+      internalID: -8212268187279573702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_184
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 473
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d9ba679ddc95b20800000000000000
+      internalID: 3123754150440705319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_185
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 394
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41cd3ebe58ac556b0800000000000000
+      internalID: -5308113909249221612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_186
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 420
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2af66e12b78feb00800000000000000
+      internalID: 860055252935047725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_187
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 428
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940c49e69ddd45af0800000000000000
+      internalID: -408457740250988471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_188
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 453
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ec6eed917c214d0800000000000000
+      internalID: -3165248674160259478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_189
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 450
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1a1a61c22c066d0800000000000000
+      internalID: -2999183857214709264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_190
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 434
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0247473dc72a6e0800000000000000
+      internalID: -1827761251125288749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_191
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 437
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6b925fc757d0a20800000000000000
+      internalID: 3030207303839758039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_192
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 402
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af958007a1e1e6dc0800000000000000
+      internalID: -3643941949598574086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_193
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 402
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915119e25603be420800000000000000
+      internalID: 2660273216023500057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_194
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 416
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84130ee5362d8580800000000000000
+      internalID: -8823354081880632182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_195
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 420
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0b9c6b30f203470800000000000000
+      internalID: 8372243400279830756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_196
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 392
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeaa6e7824cb95b00800000000000000
+      internalID: 817891801278360302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_197
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 411
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b816e1cbae33ef40800000000000000
+      internalID: 5756513656123037881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_198
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 418
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82ce9e81d2436f60800000000000000
+      internalID: 8026332428712723084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_199
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 404
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b94364eb5520920800000000000000
+      internalID: 2955018581218466633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_200
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 413
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d234e3d0ce5c0d60800000000000000
+      internalID: 7857759632136352468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_201
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 394
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79516eca83d2bb40800000000000000
+      internalID: 5454654691820525948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_202
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 291
+        width: 84
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c924c83b0758ec8d0800000000000000
+      internalID: -2824173197219577188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_203
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 362
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5796e4a3c6a30c0800000000000000
+      internalID: -4595241472098732635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_204
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 372
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf0a518e0f0aaaa0800000000000000
+      internalID: -6149085786246869053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_205
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 376
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fd03e159b2e1260800000000000000
+      internalID: 7070136384474898230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_206
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 372
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0cfbf83aaaf88310800000000000000
+      internalID: 1407650492560702474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_207
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 217
+        width: 42
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f166fe73baa92450800000000000000
+      internalID: 6064566061137027572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_208
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 341
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42d804d4dee06c50800000000000000
+      internalID: 6656582847111418446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_209
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 330
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f4a8ada65698140800000000000000
+      internalID: 4722417193882111828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_210
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 303
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96040b72fbfe04840800000000000000
+      internalID: 5206424773523947625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_211
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 231
+        width: 59
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4145fe475364a00800000000000000
+      internalID: 740337965096768704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_212
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 319
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000ce945a18b60630800000000000000
+      internalID: 3893001351136722944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_213
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 319
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bfbb53d2bf484360800000000000000
+      internalID: 7154055637546811320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_214
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 297
+        width: 23
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0724e2925893630800000000000000
+      internalID: 3907300563636875487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_215
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 337
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6645f8394705f4f50800000000000000
+      internalID: 6867796418385368166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_216
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 241
+        width: 105
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe87802710a15080800000000000000
+      internalID: -9200396542550765835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_217
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 326
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02056e6bb519636a0800000000000000
+      internalID: -6469823991574540256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_218
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 309
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1b7966895e10620800000000000000
+      internalID: 2738722491136979415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_219
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 309
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29aaeb0482d8bba80800000000000000
+      internalID: -8450005071806158190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_220
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 295
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6614ec5b604118ee0800000000000000
+      internalID: -1260704401634475674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_221
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 289
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcea9beed03609d20800000000000000
+      internalID: 3283233039843962575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_222
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 275
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00433a9cd422178d0800000000000000
+      internalID: -2850459371658071040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_223
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 285
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ecc3c87dcb730a90800000000000000
+      internalID: -7348894044513907485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_224
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 288
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12210d1d7edbff470800000000000000
+      internalID: 8430665830816027169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_225
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 294
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1215eb30cc01810800000000000000
+      internalID: 1734110172987597297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_226
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 283
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc98a875dbcc2e60800000000000000
+      internalID: 7938944360860130519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_227
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 285
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22190a85c22c9e20800000000000000
+      internalID: 3358597653931299373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_228
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 257
+        width: 50
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844bc2c205708eb10800000000000000
+      internalID: 2010865274540831816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_229
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 263
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee93c726456ebd7c0800000000000000
+      internalID: -4045386590158308882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_230
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 259
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5d633fc5a74b6e0800000000000000
+      internalID: -1822697409542171176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_231
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 249
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04225ec066b9ef120800000000000000
+      internalID: 2449566109941441088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_232
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 240
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2c6aba5f1664090800000000000000
+      internalID: -8050639576103468381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_233
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 241
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e52d944f197662b0800000000000000
+      internalID: -5591648712131795482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_234
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 231
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3fc349a847b8100800000000000000
+      internalID: 111310754342040529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_235
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 152
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9c89b229e1f9360800000000000000
+      internalID: 7178489944197351921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_236
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 209
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4144428d279102e80800000000000000
+      internalID: -8205530540025822188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_237
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 176
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814214aeae71bc3f0800000000000000
+      internalID: -879583004500876264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_238
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 175
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395fa8a62df0b1020800000000000000
+      internalID: 2313460229989922195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_239
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 160
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047d24482fa73cc80800000000000000
+      internalID: -8303658105921415360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_240
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 176
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4d04358d6ba5310800000000000000
+      internalID: 1394628074850538732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_241
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 142
+        width: 43
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b34dd70db3cb7e20800000000000000
+      internalID: 3349485964528272305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_242
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 158
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a51fbb7392bb0f0800000000000000
+      internalID: -1100240364608857542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_243
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 180
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ecaa506bf933ad0800000000000000
+      internalID: -2723657745501073805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_244
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 191
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6a98f75d485b290800000000000000
+      internalID: -7875242320884816187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_245
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 208
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95fbc25bc14d08c50800000000000000
+      internalID: 6665560668272115545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_246
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 173
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b701678cfbebe53f0800000000000000
+      internalID: -910080343771049861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_247
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 160
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fed9a76ecca4f90800000000000000
+      internalID: -6968532183130706097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_248
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 148
+        width: 31
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f4f34f62aa194d0800000000000000
+      internalID: -3129533181762515180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_249
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 103
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8dd7b3e514cb1340800000000000000
+      internalID: 4835674223206194572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_250
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 108
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84f2c3f8121f1be0800000000000000
+      internalID: -1504463852140301171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuelEffects180_251
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 112
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0105f5e6b2843300800000000000000
+      internalID: 230953202956435722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DuelEffects180_0: -3334669655951010677
+      DuelEffects180_1: 4591865566170705617
+      DuelEffects180_10: -5528044407455187051
+      DuelEffects180_100: -6714448352149872708
+      DuelEffects180_101: -8145608676198624040
+      DuelEffects180_102: 2356697354638689764
+      DuelEffects180_103: -8166898860275781421
+      DuelEffects180_104: 7281926836640837600
+      DuelEffects180_105: 8014310209232125431
+      DuelEffects180_106: -8151734799663339550
+      DuelEffects180_107: -4718742782731693600
+      DuelEffects180_108: 2453086154464438066
+      DuelEffects180_109: 2089557200224561635
+      DuelEffects180_11: 8710288594803780526
+      DuelEffects180_110: -2102863618012909179
+      DuelEffects180_111: 5483835341565288373
+      DuelEffects180_112: 5120754982917293545
+      DuelEffects180_113: -1485725888443031616
+      DuelEffects180_114: -4438620304686066840
+      DuelEffects180_115: -7399466687848883990
+      DuelEffects180_116: 2158204183457176037
+      DuelEffects180_117: -4148335971610981161
+      DuelEffects180_118: 2126448632923102642
+      DuelEffects180_119: 6842935913567388052
+      DuelEffects180_12: 9184200692891758405
+      DuelEffects180_120: -5045250293839556413
+      DuelEffects180_121: -8958741773735555479
+      DuelEffects180_122: -2823615767657574185
+      DuelEffects180_123: -3887353231769351111
+      DuelEffects180_124: -5130863819133387219
+      DuelEffects180_125: -9138979774389991952
+      DuelEffects180_126: -6901187773196277352
+      DuelEffects180_127: 76281301856376807
+      DuelEffects180_128: -4963909895694141894
+      DuelEffects180_129: 8861573687125350227
+      DuelEffects180_13: -4293551286230495732
+      DuelEffects180_130: 7147108920831778273
+      DuelEffects180_131: 5572153211284249495
+      DuelEffects180_132: -762550615354047283
+      DuelEffects180_133: -8993462876503554485
+      DuelEffects180_134: 5526423314173956062
+      DuelEffects180_135: -8841062825195525251
+      DuelEffects180_136: -3814727057706438841
+      DuelEffects180_137: 7847282393686208884
+      DuelEffects180_138: -7551923094217253477
+      DuelEffects180_139: -2113615318954364284
+      DuelEffects180_14: -6539790200742708746
+      DuelEffects180_140: 2947150919581157576
+      DuelEffects180_141: -5871789852830897840
+      DuelEffects180_142: 8725030620307290303
+      DuelEffects180_143: 3185720321265302346
+      DuelEffects180_144: -7019082668332458955
+      DuelEffects180_145: 8637775449667133759
+      DuelEffects180_146: 6755861639264584253
+      DuelEffects180_147: -5026593726757920260
+      DuelEffects180_148: -5036990292669707002
+      DuelEffects180_149: 8641649870812294360
+      DuelEffects180_15: -8787894330169810234
+      DuelEffects180_150: 1402088390983376766
+      DuelEffects180_151: -2367593227646605839
+      DuelEffects180_152: -8664464500473961786
+      DuelEffects180_153: 8592311767810451137
+      DuelEffects180_154: -4891386360975105525
+      DuelEffects180_155: 7245026959568451140
+      DuelEffects180_156: -5144799614260045551
+      DuelEffects180_157: -5248447029576233004
+      DuelEffects180_158: 1774009224943295323
+      DuelEffects180_159: -598245626687100005
+      DuelEffects180_16: -2276286090888324630
+      DuelEffects180_160: -3190928016851620713
+      DuelEffects180_161: 52193456515183214
+      DuelEffects180_162: -8643365921445010430
+      DuelEffects180_163: -5487173304080466056
+      DuelEffects180_164: -1780236075208449715
+      DuelEffects180_165: -8295718308305873802
+      DuelEffects180_166: -1622872608074608239
+      DuelEffects180_167: 7572368269554225603
+      DuelEffects180_168: 1288123910272814222
+      DuelEffects180_169: 6375937230331292289
+      DuelEffects180_17: -6653971050532471141
+      DuelEffects180_170: 3130190002224942186
+      DuelEffects180_171: -7667549843309417857
+      DuelEffects180_172: -1970172716082282801
+      DuelEffects180_173: -6694093695139004863
+      DuelEffects180_174: -6283849479285802551
+      DuelEffects180_175: -2595916250470647990
+      DuelEffects180_176: 5278810866313276005
+      DuelEffects180_177: -7449887319668450598
+      DuelEffects180_178: -6978266379539607897
+      DuelEffects180_179: -5385719213083695700
+      DuelEffects180_18: -2102655729190950107
+      DuelEffects180_180: 8018714014542384869
+      DuelEffects180_181: 7874882263179754825
+      DuelEffects180_182: -8797889433772570111
+      DuelEffects180_183: -8212268187279573702
+      DuelEffects180_184: 3123754150440705319
+      DuelEffects180_185: -5308113909249221612
+      DuelEffects180_186: 860055252935047725
+      DuelEffects180_187: -408457740250988471
+      DuelEffects180_188: -3165248674160259478
+      DuelEffects180_189: -2999183857214709264
+      DuelEffects180_19: -5066288314308455705
+      DuelEffects180_190: -1827761251125288749
+      DuelEffects180_191: 3030207303839758039
+      DuelEffects180_192: -3643941949598574086
+      DuelEffects180_193: 2660273216023500057
+      DuelEffects180_194: -8823354081880632182
+      DuelEffects180_195: 8372243400279830756
+      DuelEffects180_196: 817891801278360302
+      DuelEffects180_197: 5756513656123037881
+      DuelEffects180_198: 8026332428712723084
+      DuelEffects180_199: 2955018581218466633
+      DuelEffects180_2: 5032132740558465555
+      DuelEffects180_20: -4100027441749857284
+      DuelEffects180_200: 7857759632136352468
+      DuelEffects180_201: 5454654691820525948
+      DuelEffects180_202: -2824173197219577188
+      DuelEffects180_203: -4595241472098732635
+      DuelEffects180_204: -6149085786246869053
+      DuelEffects180_205: 7070136384474898230
+      DuelEffects180_206: 1407650492560702474
+      DuelEffects180_207: 6064566061137027572
+      DuelEffects180_208: 6656582847111418446
+      DuelEffects180_209: 4722417193882111828
+      DuelEffects180_21: -8803196804512913086
+      DuelEffects180_210: 5206424773523947625
+      DuelEffects180_211: 740337965096768704
+      DuelEffects180_212: 3893001351136722944
+      DuelEffects180_213: 7154055637546811320
+      DuelEffects180_214: 3907300563636875487
+      DuelEffects180_215: 6867796418385368166
+      DuelEffects180_216: -9200396542550765835
+      DuelEffects180_217: -6469823991574540256
+      DuelEffects180_218: 2738722491136979415
+      DuelEffects180_219: -8450005071806158190
+      DuelEffects180_22: 4418639124890776582
+      DuelEffects180_220: -1260704401634475674
+      DuelEffects180_221: 3283233039843962575
+      DuelEffects180_222: -2850459371658071040
+      DuelEffects180_223: -7348894044513907485
+      DuelEffects180_224: 8430665830816027169
+      DuelEffects180_225: 1734110172987597297
+      DuelEffects180_226: 7938944360860130519
+      DuelEffects180_227: 3358597653931299373
+      DuelEffects180_228: 2010865274540831816
+      DuelEffects180_229: -4045386590158308882
+      DuelEffects180_23: 1392890468305478375
+      DuelEffects180_230: -1822697409542171176
+      DuelEffects180_231: 2449566109941441088
+      DuelEffects180_232: -8050639576103468381
+      DuelEffects180_233: -5591648712131795482
+      DuelEffects180_234: 111310754342040529
+      DuelEffects180_235: 7178489944197351921
+      DuelEffects180_236: -8205530540025822188
+      DuelEffects180_237: -879583004500876264
+      DuelEffects180_238: 2313460229989922195
+      DuelEffects180_239: -8303658105921415360
+      DuelEffects180_24: -4803126865725182191
+      DuelEffects180_240: 1394628074850538732
+      DuelEffects180_241: 3349485964528272305
+      DuelEffects180_242: -1100240364608857542
+      DuelEffects180_243: -2723657745501073805
+      DuelEffects180_244: -7875242320884816187
+      DuelEffects180_245: 6665560668272115545
+      DuelEffects180_246: -910080343771049861
+      DuelEffects180_247: -6968532183130706097
+      DuelEffects180_248: -3129533181762515180
+      DuelEffects180_249: 4835674223206194572
+      DuelEffects180_25: 5118400890692439298
+      DuelEffects180_250: -1504463852140301171
+      DuelEffects180_251: 230953202956435722
+      DuelEffects180_26: 6953926845891696276
+      DuelEffects180_27: -4057615458585658930
+      DuelEffects180_28: 7651127734896851324
+      DuelEffects180_29: 7574953967665492519
+      DuelEffects180_3: -3894050063979035509
+      DuelEffects180_30: 3410383879942991083
+      DuelEffects180_31: -338690184747669403
+      DuelEffects180_32: -3476691826248029708
+      DuelEffects180_33: 6117264722504334629
+      DuelEffects180_34: 8717791260414261211
+      DuelEffects180_35: 6982801019938799652
+      DuelEffects180_36: -6816336803145537536
+      DuelEffects180_37: 8322658737294580111
+      DuelEffects180_38: -4303210110356764799
+      DuelEffects180_39: -155142246709769877
+      DuelEffects180_4: 1053487072633103239
+      DuelEffects180_40: 1245631386914759239
+      DuelEffects180_41: -7032012298034518175
+      DuelEffects180_42: 5632233135465547840
+      DuelEffects180_43: -5192840073418306311
+      DuelEffects180_44: -6001933995899960367
+      DuelEffects180_45: -977569999339838526
+      DuelEffects180_46: -1741935500924933207
+      DuelEffects180_47: 4017208701274946912
+      DuelEffects180_48: -7953099720522359694
+      DuelEffects180_49: 6869789304414214327
+      DuelEffects180_5: -3029426542799931472
+      DuelEffects180_50: 3646954453451596022
+      DuelEffects180_51: 2670257464407623001
+      DuelEffects180_52: 8839996531995594213
+      DuelEffects180_53: -414235864153811495
+      DuelEffects180_54: 6792627576285881255
+      DuelEffects180_55: 112848397065300846
+      DuelEffects180_56: 2170282396206860229
+      DuelEffects180_57: -4981090400226063100
+      DuelEffects180_58: 912278116014483181
+      DuelEffects180_59: 8572214400200732192
+      DuelEffects180_6: 956528526491332657
+      DuelEffects180_60: -7104363155166339357
+      DuelEffects180_61: 1569117404683040758
+      DuelEffects180_62: -78825613539958530
+      DuelEffects180_63: 7843932841802291789
+      DuelEffects180_64: 333978283317052571
+      DuelEffects180_65: 8260832943477103546
+      DuelEffects180_66: -5145904752512639353
+      DuelEffects180_67: 7106295414419932003
+      DuelEffects180_68: 3980453816092867886
+      DuelEffects180_69: 7569667402434733088
+      DuelEffects180_7: -7704166302440144183
+      DuelEffects180_70: 5525045579427560584
+      DuelEffects180_71: -9033500392792637117
+      DuelEffects180_72: 1565458139313351482
+      DuelEffects180_73: -4634496537604498320
+      DuelEffects180_74: -4931439357648936100
+      DuelEffects180_75: 480025922444804862
+      DuelEffects180_76: -526591738048141140
+      DuelEffects180_77: -342121569844483360
+      DuelEffects180_78: -8165163071365391491
+      DuelEffects180_79: 805063783987426480
+      DuelEffects180_8: 3062800912975278123
+      DuelEffects180_80: 5170507977560522136
+      DuelEffects180_81: 9007702386899394572
+      DuelEffects180_82: -8032959087200326972
+      DuelEffects180_83: -5416966881751565824
+      DuelEffects180_84: -4898359147911806465
+      DuelEffects180_85: -7229430032715521884
+      DuelEffects180_86: 4091361273934032592
+      DuelEffects180_87: -9210227222396227486
+      DuelEffects180_88: -8554384791629809677
+      DuelEffects180_89: -3311312633986896804
+      DuelEffects180_9: 8781108255237194340
+      DuelEffects180_90: 1091230776413885732
+      DuelEffects180_91: 2773068476813060890
+      DuelEffects180_92: -9141868468794476487
+      DuelEffects180_93: 3224723700231583134
+      DuelEffects180_94: -8754175452482008525
+      DuelEffects180_95: -3128277740440573170
+      DuelEffects180_96: -710691105932214360
+      DuelEffects180_97: 5637639831009226321
+      DuelEffects180_98: 1785594640407839932
+      DuelEffects180_99: -1818508931949052336
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

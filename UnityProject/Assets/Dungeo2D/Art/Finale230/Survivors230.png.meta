@@ -1,0 +1,1066 @@
+fileFormatVersion: 2
+guid: 553ec62c4444948d9b42af3d84952cec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5641598787145069446
+    second: Survivors230_0
+  - first:
+      213: -5531486072034292656
+    second: Survivors230_1
+  - first:
+      213: 8646542747697508239
+    second: Survivors230_2
+  - first:
+      213: -9104220183917125974
+    second: Survivors230_3
+  - first:
+      213: 4431569061059021981
+    second: Survivors230_4
+  - first:
+      213: 1712045496531383277
+    second: Survivors230_5
+  - first:
+      213: 883578145175013355
+    second: Survivors230_6
+  - first:
+      213: 2529864432024576762
+    second: Survivors230_7
+  - first:
+      213: -1097076548614334325
+    second: Survivors230_8
+  - first:
+      213: 542814791008523546
+    second: Survivors230_9
+  - first:
+      213: 7471292133720202820
+    second: Survivors230_10
+  - first:
+      213: 5854326084653708360
+    second: Survivors230_11
+  - first:
+      213: 7427239445320225129
+    second: Survivors230_12
+  - first:
+      213: -22407136808577616
+    second: Survivors230_13
+  - first:
+      213: -3814037052009039509
+    second: Survivors230_14
+  - first:
+      213: 2059156292508627550
+    second: Survivors230_15
+  - first:
+      213: -4587194168376695688
+    second: Survivors230_16
+  - first:
+      213: 3196026798562284968
+    second: Survivors230_17
+  - first:
+      213: -6051263605261855843
+    second: Survivors230_18
+  - first:
+      213: -3563181542923270663
+    second: Survivors230_19
+  - first:
+      213: 7134916266913785254
+    second: Survivors230_20
+  - first:
+      213: 4718475472623199427
+    second: Survivors230_21
+  - first:
+      213: -6496297942806956534
+    second: Survivors230_22
+  - first:
+      213: 5191103568183796900
+    second: Survivors230_23
+  - first:
+      213: -8478750869985779412
+    second: Survivors230_24
+  - first:
+      213: -5411909185014464045
+    second: Survivors230_25
+  - first:
+      213: -7391992167320082698
+    second: Survivors230_26
+  - first:
+      213: 2221002945908377957
+    second: Survivors230_27
+  - first:
+      213: -6834851629902919721
+    second: Survivors230_28
+  - first:
+      213: 2278316976746147723
+    second: Survivors230_29
+  - first:
+      213: 3629512987965875313
+    second: Survivors230_30
+  - first:
+      213: 1769887486189799542
+    second: Survivors230_31
+  - first:
+      213: -7596928415755181631
+    second: Survivors230_32
+  - first:
+      213: 6451476858209791143
+    second: Survivors230_33
+  - first:
+      213: -5723622683393574743
+    second: Survivors230_34
+  - first:
+      213: 2182445250835352930
+    second: Survivors230_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Survivors230_0
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 917
+        width: 133
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6837e09d43cfa4e40800000000000000
+      internalID: 5641598787145069446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_1
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 927
+        width: 171
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c006c79b63c33b0800000000000000
+      internalID: -5531486072034292656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_2
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 933
+        width: 73
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f6db351d0bef770800000000000000
+      internalID: 8646542747697508239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_3
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 926
+        width: 103
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae9dac9aff47a180800000000000000
+      internalID: -9104220183917125974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_4
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 967
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9cc802e498108d30800000000000000
+      internalID: 4431569061059021981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_5
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 931
+        width: 45
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de37f0cee4862c710800000000000000
+      internalID: 1712045496531383277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_6
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 978
+        width: 77
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7847244a9134c00800000000000000
+      internalID: 883578145175013355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_7
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 969
+        width: 51
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af268b01c42eb1320800000000000000
+      internalID: 2529864432024576762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_8
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 927
+        width: 113
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b885e6c01b666c0f0800000000000000
+      internalID: -1097076548614334325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_9
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 917
+        width: 137
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1514ec2d27788700800000000000000
+      internalID: 542814791008523546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_10
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 973
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e109b6c9c5fa760800000000000000
+      internalID: 7471292133720202820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_11
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 69
+        width: 291
+        height: 933
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84476137e8ebe3150800000000000000
+      internalID: 5854326084653708360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 519
+        height: 904
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961d410acead21760800000000000000
+      internalID: 7427239445320225129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_13
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 142
+        width: 260
+        height: 750
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5571ae3d460bff0800000000000000
+      internalID: -22407136808577616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_14
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 139
+        width: 261
+        height: 716
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69b2d24281d11bc0800000000000000
+      internalID: -3814037052009039509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_15
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 0
+        width: 296
+        height: 896
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52bcf7fcb7939c10800000000000000
+      internalID: 2059156292508627550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_16
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 29
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874e92635330750c0800000000000000
+      internalID: -4587194168376695688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_17
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 17
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a51fe4a0719a5c20800000000000000
+      internalID: 3196026798562284968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_18
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 37
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d931e1edfc7950ca0800000000000000
+      internalID: -6051263605261855843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_19
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 23
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f584d7e3490d8ec0800000000000000
+      internalID: -3563181542923270663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_20
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 25
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a56d87da80540360800000000000000
+      internalID: 7134916266913785254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_21
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 13
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4691b51746b7140800000000000000
+      internalID: 4718475472623199427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_22
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 15
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06f3eb907388d5a0800000000000000
+      internalID: -6496297942806956534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_23
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 25
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4abdd01318a0840800000000000000
+      internalID: 5191103568183796900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_24
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 0
+        width: 77
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21a67f810d655a80800000000000000
+      internalID: -8478750869985779412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_25
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 23
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d10a8e054905e4b0800000000000000
+      internalID: -5411909185014464045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_26
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 0
+        width: 55
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6aa6cc94e5a6990800000000000000
+      internalID: -7391992167320082698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_27
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 31
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56907f3796692de10800000000000000
+      internalID: 2221002945908377957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_28
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 0
+        width: 93
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7032bb7aab521a0800000000000000
+      internalID: -6834851629902919721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_29
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 17
+        width: 87
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f22b428353e9f10800000000000000
+      internalID: 2278316976746147723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_30
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 0
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1746f5325de9e5230800000000000000
+      internalID: 3629512987965875313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_31
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 21
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67880ca9a47ef8810800000000000000
+      internalID: 1769887486189799542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_32
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 0
+        width: 64
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c167da2bd9429690800000000000000
+      internalID: -7596928415755181631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_33
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 37
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac6f3a6500488950800000000000000
+      internalID: 6451476858209791143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_34
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 46
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a835f79e7b9190b0800000000000000
+      internalID: -5723622683393574743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Survivors230_35
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 113
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d87cd746a994e10800000000000000
+      internalID: 2182445250835352930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Survivors230_0: 5641598787145069446
+      Survivors230_1: -5531486072034292656
+      Survivors230_10: 7471292133720202820
+      Survivors230_11: 5854326084653708360
+      Survivors230_12: 7427239445320225129
+      Survivors230_13: -22407136808577616
+      Survivors230_14: -3814037052009039509
+      Survivors230_15: 2059156292508627550
+      Survivors230_16: -4587194168376695688
+      Survivors230_17: 3196026798562284968
+      Survivors230_18: -6051263605261855843
+      Survivors230_19: -3563181542923270663
+      Survivors230_2: 8646542747697508239
+      Survivors230_20: 7134916266913785254
+      Survivors230_21: 4718475472623199427
+      Survivors230_22: -6496297942806956534
+      Survivors230_23: 5191103568183796900
+      Survivors230_24: -8478750869985779412
+      Survivors230_25: -5411909185014464045
+      Survivors230_26: -7391992167320082698
+      Survivors230_27: 2221002945908377957
+      Survivors230_28: -6834851629902919721
+      Survivors230_29: 2278316976746147723
+      Survivors230_3: -9104220183917125974
+      Survivors230_30: 3629512987965875313
+      Survivors230_31: 1769887486189799542
+      Survivors230_32: -7596928415755181631
+      Survivors230_33: 6451476858209791143
+      Survivors230_34: -5723622683393574743
+      Survivors230_35: 2182445250835352930
+      Survivors230_4: 4431569061059021981
+      Survivors230_5: 1712045496531383277
+      Survivors230_6: 883578145175013355
+      Survivors230_7: 2529864432024576762
+      Survivors230_8: -1097076548614334325
+      Survivors230_9: 542814791008523546
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

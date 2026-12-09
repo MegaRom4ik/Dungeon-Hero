@@ -1,0 +1,21 @@
+# Электрические эффекты и смена погоды
+
+10 ноября 2026. Встроенный image_gen по навыку imagegen создал прозрачный атлас. Файл: Assets/Dungeo2D/Art/Effects180/DuelEffects180.png. Оригинал оставлен в generated_images Codex. При регистрации Unity Sprite.Create выделяет четыре кадра волны и четыре кадра молнии по альфа-границам. Один общий PPU на последовательность сохраняет её масштаб; эффекты привязаны к земле.
+
+BattleEffects170 заменяет прежние линии дуги и кольца на текстурированные анимированные гребни энергии и ветвящиеся молнии. Два слоя с аддитивным свечением создают яркое ядро и мягкий ореол. След клинка использует наклонённый энергетический шлейф. Добавлены мягкая пыль, искры, каменные осколки и свет у места удара. Пул: 144 частицы, 6 волн и 6 вспышек молний. Шейдер DuelGlow180 сохранён в материале, на который ссылается сцена; он не зависит от одного лишь Shader.Find в сборке. Пыль использует процедурный радиальный спрайт, осколки — срез прежней StoneFloor120.png.
+
+Первая фаза сохраняет исходный закат. При переходе во вторую погода плавно усиливается примерно за 2.9 секунды: небо холоднее и темнее, вокруг лорда мягкий ореол, на заднем плане периодически вспыхивают приглушённые молнии. Фоновые вспышки визуальны и не наносят урон. Яркие молнии перехода и удара в землю сопровождают существующие действия босса.
+
+После победы новые фоновые вспышки прекращаются, уже появившиеся затухают, а коэффициент грозы за 2.5 секунды возвращается к нулю. Исходные цвета каждого SpriteRenderer сохранены и восстанавливаются точно. Затухание продолжается даже после быстрого получения ключа и завершения главы; пауза останавливает все эффекты и погоду. Повтор начинает со светлого неба.
+
+Баланс боя не изменён: скорость волн 6, граница высоты поражения 0.67, дальность попадания 0.65, урон 140% прежнего C++ профиля. Красная отметка на земле остаётся простым читаемым предупреждением.
+
+## Проверка
+
+FieldChecks170.RunFromDungeon прошёл unit-проверки правил боя и Play Mode-сценарий обеих фаз. Дополнительно проверены постепенное затемнение, фоновые молнии, пауза, возврат точных исходных цветов после победы и немедленного завершения, прекращение вспышек и чистый повтор. Проверены попадание волны, уклонение прыжком, ключ, выход и освобождение native handles. Fixture готовит позиции и здоровье; это не ручная оценка сложности. Лог: TEST_RESULTS_EFFECTS180.txt.
+
+Превью: Effects180-0.png — исходный закат; Effects180-1.png — гроза и электрические эффекты; Effects180-2.png — восстановление заката. Генератор BattleEffectsSetup180.PatchAndRender обновляет только девятую сцену; FieldSetup170 при пересоздании также регистрирует новый атлас.
+
+## Полный промпт
+
+Use case: stylized-concept. Production VFX SPRITE SHEET on genuine transparent background for a detailed painterly pixel-art medieval 2D action game. EXACT grid 4 columns by 2 rows, EIGHT separate sprites with generous transparent margins inside equal cells, absolutely no overlap between cells. TOP ROW: FOUR consecutive animation frames of the SAME low ground-travelling magical shockwave facing RIGHT. The shockwave is a thick curling crest of electric cyan and icy blue energy with brilliant white core, flowing semi-transparent feathery tail trailing left, tiny warm gold sparks and dust near its lower edge. An irregular powerful fluid crest, NOT a simple arc line, NOT a ring, NOT a circle, NOT an icon. Keep same overall size, baseline, facing and scale in all four frames; inner energy filaments evolve between frames. Low wide shape, about twice as wide as tall, ground baseline in each cell. BOTTOM ROW: FOUR consecutive frames/variants of a violent VERTICAL branching lightning strike: a brilliant irregular WHITE-CYAN core running from top to near bottom, richly textured blue aura, many smaller forked bolts, spray of tiny electric sparks at the bottom. Lightning flares irregularly then fades in the last frame; same common bolt origin and scale, fully contained in each cell. Painterly textured luminous game effects with detailed edges and natural alpha falloff, crisp highlights, controlled bloom painted into transparency. No background, no black plate, no checkerboard, no characters, no weapons, no buildings, no text, no captions, no gridlines, no border. Every cell isolated. Actual transparent alpha.

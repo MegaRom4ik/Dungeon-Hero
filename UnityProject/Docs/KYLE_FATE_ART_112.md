@@ -1,0 +1,11 @@
+# Падение Кайла
+
+Атлас `Assets/Dungeo2D/Art/KyleFate112/KyleCollapse112.png` создан через imagegen с Kyle060.png как образцом. Четыре позы: вздрагивание, потеря опоры, падение, лежащая фигура. Исходный атлас сохранён целиком. Регистрация спрайтов выполняется средствами Unity без изменения изображения. Первая поза откалибрована по исходной сидящей фигуре. Все кадры используют один PPU и существующий равномерный масштаб Кайла 0.2581179. Коллайдеры не менялись.
+
+Промпт:
+
+> Create a short 4-frame collapse animation sprite atlas for the SAME seated character Kyle from the RIGHT side of the reference image. Preserve exact identity and outfit: young adult brown-haired man with short beard and tied back hair, olive green cloak with round clasp, white rolled-sleeve shirt, brown trousers, bracers and brown boots, side facing LEFT. Detailed painterly pixel art matching the reference. Exactly FOUR SEPARATE FULL BODY POSES from left to right on one horizontal row, generous transparent margins, no overlap, transparent background. Pose1 seated flinch, hand held to chest and startled face; pose2 seated slumping sideways, one arm giving way; pose3 collapsing toward the ground on his right side, cloak folding under him; pose4 lying still on his right side on ground, eyes closed, head and boots fully visible. This is a brief non-graphic game defeat sequence: NO blood, wounds, gore, dismemberment, weapon, attacking person, floor shadow, text, labels, gridlines or scenery. Maintain same body dimensions across all poses. Four equal cells, feet and grounded parts share a consistent near-bottom baseline, enough room for lying body's width. Wide 2048x768 canvas. Only Kyle's four sprites, no standing reference figure.
+
+Интеграция: KyleFateSetup112.Apply; поведение: KyleFateAnimation2D. Генератор третьей главы также подключает анимацию.
+
+Проверка: KyleFateChecks112.Run в отдельной копии Unity, без -quit. Проверены все четыре позы, остановка на паузе, блокировка движения и дневника, однократная награда, итоговый диалог, восстановление управления, перезапуск и вариант пощады. Проверка пройдена, native handles освобождены. Тест перемещает героя к Кайлу и убивает врагов для подготовки выбора; полного прохождения главы он не выполняет.

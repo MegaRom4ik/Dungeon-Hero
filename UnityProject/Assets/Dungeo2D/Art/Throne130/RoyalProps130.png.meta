@@ -1,0 +1,2626 @@
+fileFormatVersion: 2
+guid: 2f413871f9bcc408fae967cf8030c347
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3982671115646704723
+    second: RoyalProps130_0
+  - first:
+      213: 5092148539559481525
+    second: RoyalProps130_1
+  - first:
+      213: -5564085737732253975
+    second: RoyalProps130_2
+  - first:
+      213: 1588572621206370927
+    second: RoyalProps130_3
+  - first:
+      213: 3458777970349362901
+    second: RoyalProps130_4
+  - first:
+      213: 8993371499056190536
+    second: RoyalProps130_5
+  - first:
+      213: 1767080775926016123
+    second: RoyalProps130_6
+  - first:
+      213: 2171158466800651382
+    second: RoyalProps130_7
+  - first:
+      213: -3874674380341005409
+    second: RoyalProps130_8
+  - first:
+      213: 2051333621959197601
+    second: RoyalProps130_9
+  - first:
+      213: 2166702728487916093
+    second: RoyalProps130_10
+  - first:
+      213: 5227952274574970124
+    second: RoyalProps130_11
+  - first:
+      213: -7303897871225464519
+    second: RoyalProps130_12
+  - first:
+      213: -5782471793031504918
+    second: RoyalProps130_13
+  - first:
+      213: 4068406224395208016
+    second: RoyalProps130_14
+  - first:
+      213: 561726162633554819
+    second: RoyalProps130_15
+  - first:
+      213: 6036674710829057035
+    second: RoyalProps130_16
+  - first:
+      213: 6713060635569214684
+    second: RoyalProps130_17
+  - first:
+      213: -4378697652534704480
+    second: RoyalProps130_18
+  - first:
+      213: 4959264494266870426
+    second: RoyalProps130_19
+  - first:
+      213: 7431426127198354885
+    second: RoyalProps130_20
+  - first:
+      213: -42934679927534176
+    second: RoyalProps130_21
+  - first:
+      213: -5457657820136599521
+    second: RoyalProps130_22
+  - first:
+      213: 3097718103727452543
+    second: RoyalProps130_23
+  - first:
+      213: -822268312335871828
+    second: RoyalProps130_24
+  - first:
+      213: -6553527836507005174
+    second: RoyalProps130_25
+  - first:
+      213: -4561665657827878798
+    second: RoyalProps130_26
+  - first:
+      213: -1501283894836723553
+    second: RoyalProps130_27
+  - first:
+      213: -1438987947960987141
+    second: RoyalProps130_28
+  - first:
+      213: -2427469654758048412
+    second: RoyalProps130_29
+  - first:
+      213: -6259062826250574457
+    second: RoyalProps130_30
+  - first:
+      213: 6806609991762702655
+    second: RoyalProps130_31
+  - first:
+      213: 4465268379068164809
+    second: RoyalProps130_32
+  - first:
+      213: 6616048874522453975
+    second: RoyalProps130_33
+  - first:
+      213: -1958509105598964435
+    second: RoyalProps130_34
+  - first:
+      213: -5871326584779485221
+    second: RoyalProps130_35
+  - first:
+      213: 6595961834234296317
+    second: RoyalProps130_36
+  - first:
+      213: 2230915650191825204
+    second: RoyalProps130_37
+  - first:
+      213: 7796013644807678879
+    second: RoyalProps130_38
+  - first:
+      213: 6398484814447327969
+    second: RoyalProps130_39
+  - first:
+      213: 32989681128712542
+    second: RoyalProps130_40
+  - first:
+      213: -1959316759126110404
+    second: RoyalProps130_41
+  - first:
+      213: 8801020589072026672
+    second: RoyalProps130_42
+  - first:
+      213: 6534564816541147993
+    second: RoyalProps130_43
+  - first:
+      213: 6713801478709658094
+    second: RoyalProps130_44
+  - first:
+      213: 4921886273005361396
+    second: RoyalProps130_45
+  - first:
+      213: -8835347105274134611
+    second: RoyalProps130_46
+  - first:
+      213: 2171842999628999570
+    second: RoyalProps130_47
+  - first:
+      213: 2580722776470877905
+    second: RoyalProps130_48
+  - first:
+      213: -1827261781503167765
+    second: RoyalProps130_49
+  - first:
+      213: 1094817847593731422
+    second: RoyalProps130_50
+  - first:
+      213: 8722355138868605415
+    second: RoyalProps130_51
+  - first:
+      213: 7685262130543381875
+    second: RoyalProps130_52
+  - first:
+      213: -4214215190919160053
+    second: RoyalProps130_53
+  - first:
+      213: -8285656769610385727
+    second: RoyalProps130_54
+  - first:
+      213: 8539084531230185911
+    second: RoyalProps130_55
+  - first:
+      213: -7087320996559321695
+    second: RoyalProps130_56
+  - first:
+      213: -3768612037639229415
+    second: RoyalProps130_57
+  - first:
+      213: -7055684475441513845
+    second: RoyalProps130_58
+  - first:
+      213: -4123272441235902274
+    second: RoyalProps130_59
+  - first:
+      213: -5427798155786608808
+    second: RoyalProps130_60
+  - first:
+      213: -335913319369991880
+    second: RoyalProps130_61
+  - first:
+      213: -2837729825175497212
+    second: RoyalProps130_62
+  - first:
+      213: -6063609587051201528
+    second: RoyalProps130_63
+  - first:
+      213: 985091938798929340
+    second: RoyalProps130_64
+  - first:
+      213: -5612348093726701310
+    second: RoyalProps130_65
+  - first:
+      213: -5976382866574462499
+    second: RoyalProps130_66
+  - first:
+      213: -2762597791750329794
+    second: RoyalProps130_67
+  - first:
+      213: -20465227319945327
+    second: RoyalProps130_68
+  - first:
+      213: 3049793674147620457
+    second: RoyalProps130_69
+  - first:
+      213: -501507993756830346
+    second: RoyalProps130_70
+  - first:
+      213: 6595325074660482109
+    second: RoyalProps130_71
+  - first:
+      213: 133530957286069609
+    second: RoyalProps130_72
+  - first:
+      213: 846402487823386428
+    second: RoyalProps130_73
+  - first:
+      213: 2410183766449763805
+    second: RoyalProps130_74
+  - first:
+      213: -285436917966249557
+    second: RoyalProps130_75
+  - first:
+      213: 3744919223147552078
+    second: RoyalProps130_76
+  - first:
+      213: -7900781371530435652
+    second: RoyalProps130_77
+  - first:
+      213: 9064061465711652255
+    second: RoyalProps130_78
+  - first:
+      213: 580499226422594630
+    second: RoyalProps130_79
+  - first:
+      213: -6620498483049341580
+    second: RoyalProps130_80
+  - first:
+      213: -2905365235009746127
+    second: RoyalProps130_81
+  - first:
+      213: -2199607702516132962
+    second: RoyalProps130_82
+  - first:
+      213: -2981595834343339810
+    second: RoyalProps130_83
+  - first:
+      213: 8502356663264068505
+    second: RoyalProps130_84
+  - first:
+      213: 9048414861860464961
+    second: RoyalProps130_85
+  - first:
+      213: 6728825435437592416
+    second: RoyalProps130_86
+  - first:
+      213: 6810230555401869008
+    second: RoyalProps130_87
+  - first:
+      213: -3984132260253125369
+    second: RoyalProps130_88
+  - first:
+      213: -7394393445491611555
+    second: RoyalProps130_89
+  - first:
+      213: 5530304132472280100
+    second: RoyalProps130_90
+  - first:
+      213: -8618282767354604899
+    second: RoyalProps130_91
+  - first:
+      213: -580702724392125704
+    second: RoyalProps130_92
+  - first:
+      213: -678428827489000858
+    second: RoyalProps130_93
+  - first:
+      213: 6233565905907825367
+    second: RoyalProps130_94
+  - first:
+      213: -189839460337950667
+    second: RoyalProps130_95
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RoyalProps130_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 735
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da36baea8b5bab8c0800000000000000
+      internalID: -3982671115646704723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 663
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b097fb0e12faa640800000000000000
+      internalID: 5092148539559481525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_2
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 415
+        width: 160
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6d6a6508568c2b0800000000000000
+      internalID: -5564085737732253975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_3
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 0
+        width: 761
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6abae2e16ebb0610800000000000000
+      internalID: 1588572621206370927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_4
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 701
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dece971d3c000030800000000000000
+      internalID: 3458777970349362901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_5
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 675
+        width: 55
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844dd5ebabfdecc70800000000000000
+      internalID: 8993371499056190536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_6
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 578
+        width: 86
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78ed727a9ee58810800000000000000
+      internalID: 1767080775926016123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_7
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 0
+        width: 655
+        height: 702
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c0cbc4f11812e10800000000000000
+      internalID: 2171158466800651382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_8
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 667
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f93b7731e246a3ac0800000000000000
+      internalID: -3874674380341005409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_9
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 667
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a381bc8f0dc77c10800000000000000
+      internalID: 2051333621959197601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_10
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 657
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d325461e6aca11e10800000000000000
+      internalID: 2166702728487916093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_11
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 685
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d8cb415ea6d8840800000000000000
+      internalID: 5227952274574970124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_12
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 663
+        width: 13
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939dfd5759753aa90800000000000000
+      internalID: -7303897871225464519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_13
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 672
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb14a48a8880cfa0800000000000000
+      internalID: -5782471793031504918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_14
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 681
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055801fd7e1e57830800000000000000
+      internalID: 4068406224395208016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_15
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 653
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38bf0d008f6abc700800000000000000
+      internalID: 561726162633554819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_16
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 665
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04cc837aa396c350800000000000000
+      internalID: 6036674710829057035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_17
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 644
+        width: 13
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4d2caa415992d50800000000000000
+      internalID: 6713060635569214684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_18
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 661
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a605d13fadbb33c0800000000000000
+      internalID: -4378697652534704480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_19
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 665
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9aebff38c8d2d440800000000000000
+      internalID: 4959264494266870426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_20
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 669
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdf63670bab12760800000000000000
+      internalID: 7431426127198354885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_21
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 577
+        width: 69
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0adcf56d227776ff0800000000000000
+      internalID: -42934679927534176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 594
+        width: 49
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f101025e0218244b0800000000000000
+      internalID: -5457657820136599521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_23
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 596
+        width: 48
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71b8f2f33e4dfa20800000000000000
+      internalID: 3097718103727452543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_24
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 637
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca019259357b694f0800000000000000
+      internalID: -822268312335871828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_25
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 633
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f9d5f97213d05a0800000000000000
+      internalID: -6553527836507005174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_26
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 637
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2781211c045b1b0c0800000000000000
+      internalID: -4561665657827878798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_27
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 618
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f900e35704e5a2be0800000000000000
+      internalID: -1501283894836723553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_28
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 616
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf197bdd510b70ce0800000000000000
+      internalID: -1438987947960987141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 590
+        width: 7
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d3b15d535ef4ed0800000000000000
+      internalID: -2427469654758048412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_30
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 610
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7856b7e75875329a0800000000000000
+      internalID: -6259062826250574457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_31
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 608
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31f3ab79bfe57e50800000000000000
+      internalID: 6806609991762702655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_32
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 610
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca6429cee1d7fd30800000000000000
+      internalID: 4465268379068164809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_33
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 612
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7a886e56de0db50800000000000000
+      internalID: 6616048874522453975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_34
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 563
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2dd767585af1d4e0800000000000000
+      internalID: -1958509105598964435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_35
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 586
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf49e9249bd48ea0800000000000000
+      internalID: -5871326584779485221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_36
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 594
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7b1916750998b50800000000000000
+      internalID: 6595961834234296317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_37
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 596
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4391b85c6fdc5fe10800000000000000
+      internalID: 2230915650191825204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_38
+      rect:
+        serializedVersion: 2
+        x: 2148
+        y: 578
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b2cdada11013c60800000000000000
+      internalID: 7796013644807678879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_39
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 562
+        width: 44
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea3dd1c90cfbc850800000000000000
+      internalID: 6398484814447327969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_40
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 506
+        width: 69
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e592ee0b0f3357000800000000000000
+      internalID: 32989681128712542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 496
+        width: 35
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f81d9d9cb1fc4e0800000000000000
+      internalID: -1959316759126110404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_42
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 530
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c89809891832a70800000000000000
+      internalID: 8801020589072026672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 451
+        width: 5
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95363bb34107faa50800000000000000
+      internalID: 6534564816541147993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_44
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 496
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee14bf6afd63c2d50800000000000000
+      internalID: 6713801478709658094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_45
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 500
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f81b5fec7d0e4440800000000000000
+      internalID: 4921886273005361396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_46
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 391
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daffbd29e9a826580800000000000000
+      internalID: -8835347105274134611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_47
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 401
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b2ec483bfe32e10800000000000000
+      internalID: 2171842999628999570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_48
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 393
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d67e4321b190d320800000000000000
+      internalID: 2580722776470877905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_49
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 388
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be23bd9471344a6e0800000000000000
+      internalID: -1827261781503167765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_50
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 403
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5505932803913f00800000000000000
+      internalID: 1094817847593731422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_51
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 398
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1f01929c70c0970800000000000000
+      internalID: 8722355138868605415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_52
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 389
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37dccc0803987aa60800000000000000
+      internalID: 7685262130543381875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_53
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 391
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f553a9c991485c0800000000000000
+      internalID: -4214215190919160053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_54
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 391
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6ff8c311f630d80800000000000000
+      internalID: -8285656769610385727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_55
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 387
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9120f932ce08670800000000000000
+      internalID: 8539084531230185911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_56
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 393
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a50ae69a17c4ad90800000000000000
+      internalID: -7087320996559321695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_57
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 372
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910b048915333bbc0800000000000000
+      internalID: -3768612037639229415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_58
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 368
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8af11a2a5c251e90800000000000000
+      internalID: -7055684475441513845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_59
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 364
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0f9fb8f8137c6c0800000000000000
+      internalID: -4123272441235902274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_60
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 367
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f91d3c5569ca4b0800000000000000
+      internalID: -5427798155786608808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_61
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 356
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83911a3ad98965bf0800000000000000
+      internalID: -335913319369991880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_62
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 367
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40612e942cb5e98d0800000000000000
+      internalID: -2837729825175497212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_63
+      rect:
+        serializedVersion: 2
+        x: 2097
+        y: 331
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80cf82bf43bb9dba0800000000000000
+      internalID: -6063609587051201528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_64
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 329
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5063b26efbbad00800000000000000
+      internalID: 985091938798929340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_65
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 355
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209449de42fec12b0800000000000000
+      internalID: -5612348093726701310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_66
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 347
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd13914727f9f0da0800000000000000
+      internalID: -5976382866574462499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_67
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 343
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a617df1f749a9d0800000000000000
+      internalID: -2762597791750329794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_68
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 307
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197d853fbfa47bff0800000000000000
+      internalID: -20465227319945327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_69
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 307
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9666dc9203b035a20800000000000000
+      internalID: 3049793674147620457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 214
+        width: 5
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675fa1403294a09f0800000000000000
+      internalID: -501507993756830346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_71
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 128
+        width: 23
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c5d5d363d478b50800000000000000
+      internalID: 6595325074660482109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_72
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 216
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 965dd8bb2b56ad100800000000000000
+      internalID: 133530957286069609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_73
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 166
+        width: 50
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3748b704960fbb00800000000000000
+      internalID: 846402487823386428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_74
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 198
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5b6aaad51b27120800000000000000
+      internalID: 2410183766449763805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_75
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 189
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1e6daa2ace90cf0800000000000000
+      internalID: -285436917966249557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_76
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 101
+        width: 13
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ddd382130a8f330800000000000000
+      internalID: 3744919223147552078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_77
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 126
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb3a7e5e339ca5290800000000000000
+      internalID: -7900781371530435652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_78
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 116
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9dac0e21e30acd70800000000000000
+      internalID: 9064061465711652255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_79
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 128
+        width: 60
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cce4788f85e0800800000000000000
+      internalID: 580499226422594630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_80
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 79
+        width: 64
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47dd4d1e4b34f14a0800000000000000
+      internalID: -6620498483049341580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_81
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 99
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b897846b11ea7d0800000000000000
+      internalID: -2905365235009746127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_82
+      rect:
+        serializedVersion: 2
+        x: 2146
+        y: 58
+        width: 26
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e931056d27c6971e0800000000000000
+      internalID: -2199607702516132962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_83
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 69
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed84e26c26e3f96d0800000000000000
+      internalID: -2981595834343339810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_84
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 61
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993c78b76507ef570800000000000000
+      internalID: 8502356663264068505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_85
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 63
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149ee85506d629d70800000000000000
+      internalID: 9048414861860464961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_86
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 45
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06feeda2517916d50800000000000000
+      internalID: 6728825435437592416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_87
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 37
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d65d35ab9cc28e50800000000000000
+      internalID: 6810230555401869008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_88
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 51
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705307171d485b8c0800000000000000
+      internalID: -3984132260253125369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_89
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 21
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58eef7a656d16990800000000000000
+      internalID: -7394393445491611555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_90
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 11
+        width: 74
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42492e3ce469fbc40800000000000000
+      internalID: 5530304132472280100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_91
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 39
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9255f51c75b56880800000000000000
+      internalID: -8618282767354604899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_92
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 29
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa7188e2fde0f7f0800000000000000
+      internalID: -580702724392125704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_93
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662222c639cb596f0800000000000000
+      internalID: -678428827489000858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_94
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 15
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da3f912a23128650800000000000000
+      internalID: 6233565905907825367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoyalProps130_95
+      rect:
+        serializedVersion: 2
+        x: 2027
+        y: 15
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5306432440e8d5df0800000000000000
+      internalID: -189839460337950667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RoyalProps130_0: -3982671115646704723
+      RoyalProps130_1: 5092148539559481525
+      RoyalProps130_10: 2166702728487916093
+      RoyalProps130_11: 5227952274574970124
+      RoyalProps130_12: -7303897871225464519
+      RoyalProps130_13: -5782471793031504918
+      RoyalProps130_14: 4068406224395208016
+      RoyalProps130_15: 561726162633554819
+      RoyalProps130_16: 6036674710829057035
+      RoyalProps130_17: 6713060635569214684
+      RoyalProps130_18: -4378697652534704480
+      RoyalProps130_19: 4959264494266870426
+      RoyalProps130_2: -5564085737732253975
+      RoyalProps130_20: 7431426127198354885
+      RoyalProps130_21: -42934679927534176
+      RoyalProps130_22: -5457657820136599521
+      RoyalProps130_23: 3097718103727452543
+      RoyalProps130_24: -822268312335871828
+      RoyalProps130_25: -6553527836507005174
+      RoyalProps130_26: -4561665657827878798
+      RoyalProps130_27: -1501283894836723553
+      RoyalProps130_28: -1438987947960987141
+      RoyalProps130_29: -2427469654758048412
+      RoyalProps130_3: 1588572621206370927
+      RoyalProps130_30: -6259062826250574457
+      RoyalProps130_31: 6806609991762702655
+      RoyalProps130_32: 4465268379068164809
+      RoyalProps130_33: 6616048874522453975
+      RoyalProps130_34: -1958509105598964435
+      RoyalProps130_35: -5871326584779485221
+      RoyalProps130_36: 6595961834234296317
+      RoyalProps130_37: 2230915650191825204
+      RoyalProps130_38: 7796013644807678879
+      RoyalProps130_39: 6398484814447327969
+      RoyalProps130_4: 3458777970349362901
+      RoyalProps130_40: 32989681128712542
+      RoyalProps130_41: -1959316759126110404
+      RoyalProps130_42: 8801020589072026672
+      RoyalProps130_43: 6534564816541147993
+      RoyalProps130_44: 6713801478709658094
+      RoyalProps130_45: 4921886273005361396
+      RoyalProps130_46: -8835347105274134611
+      RoyalProps130_47: 2171842999628999570
+      RoyalProps130_48: 2580722776470877905
+      RoyalProps130_49: -1827261781503167765
+      RoyalProps130_5: 8993371499056190536
+      RoyalProps130_50: 1094817847593731422
+      RoyalProps130_51: 8722355138868605415
+      RoyalProps130_52: 7685262130543381875
+      RoyalProps130_53: -4214215190919160053
+      RoyalProps130_54: -8285656769610385727
+      RoyalProps130_55: 8539084531230185911
+      RoyalProps130_56: -7087320996559321695
+      RoyalProps130_57: -3768612037639229415
+      RoyalProps130_58: -7055684475441513845
+      RoyalProps130_59: -4123272441235902274
+      RoyalProps130_6: 1767080775926016123
+      RoyalProps130_60: -5427798155786608808
+      RoyalProps130_61: -335913319369991880
+      RoyalProps130_62: -2837729825175497212
+      RoyalProps130_63: -6063609587051201528
+      RoyalProps130_64: 985091938798929340
+      RoyalProps130_65: -5612348093726701310
+      RoyalProps130_66: -5976382866574462499
+      RoyalProps130_67: -2762597791750329794
+      RoyalProps130_68: -20465227319945327
+      RoyalProps130_69: 3049793674147620457
+      RoyalProps130_7: 2171158466800651382
+      RoyalProps130_70: -501507993756830346
+      RoyalProps130_71: 6595325074660482109
+      RoyalProps130_72: 133530957286069609
+      RoyalProps130_73: 846402487823386428
+      RoyalProps130_74: 2410183766449763805
+      RoyalProps130_75: -285436917966249557
+      RoyalProps130_76: 3744919223147552078
+      RoyalProps130_77: -7900781371530435652
+      RoyalProps130_78: 9064061465711652255
+      RoyalProps130_79: 580499226422594630
+      RoyalProps130_8: -3874674380341005409
+      RoyalProps130_80: -6620498483049341580
+      RoyalProps130_81: -2905365235009746127
+      RoyalProps130_82: -2199607702516132962
+      RoyalProps130_83: -2981595834343339810
+      RoyalProps130_84: 8502356663264068505
+      RoyalProps130_85: 9048414861860464961
+      RoyalProps130_86: 6728825435437592416
+      RoyalProps130_87: 6810230555401869008
+      RoyalProps130_88: -3984132260253125369
+      RoyalProps130_89: -7394393445491611555
+      RoyalProps130_9: 2051333621959197601
+      RoyalProps130_90: 5530304132472280100
+      RoyalProps130_91: -8618282767354604899
+      RoyalProps130_92: -580702724392125704
+      RoyalProps130_93: -678428827489000858
+      RoyalProps130_94: 6233565905907825367
+      RoyalProps130_95: -189839460337950667
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

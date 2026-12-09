@@ -1,0 +1,27 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.Linq;
+using DungeoHero;
+using DungeoHero.TwoD;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+[InitializeOnLoad]
+public static class KyleFateChecks112 {
+    const string Key="Kyle112Checks";static readonly Stack<IEnumerator> steps=new Stack<IEnumerator>();static Dungeo2DGame game;static LightForestChapter2D chapter;
+    static KyleFateChecks112(){EditorApplication.update+=Tick;EditorApplication.playModeStateChanged+=Changed;}
+    public static void Run(){if(!Application.isBatchMode)throw new Exception("Batch only");SessionState.SetInt(Key,1);SessionState.SetFloat(Key+"Deadline",(float)EditorApplication.timeSinceStartup+65);SessionState.SetBool("DungeoStartField",false);SessionState.SetBool("DungeoStartDungeon",false);SessionState.SetBool("DungeoStartThrone",false);SessionState.SetBool("DungeoStartCastle",false);SessionState.SetBool("DungeoStartDark",false);SessionState.SetBool("DungeoStartSwamp",false);SessionState.SetBool("DungeoStartLightForest",true);SessionState.SetBool("DungeoStartForest",false);EditorSceneManager.OpenScene(LightForestSetup060.ScenePath);Dungeo2DSetup.SetPlayScene();EditorApplication.isPlaying=true;}
+    static void Require(bool ok,string reason){if(!ok)throw new Exception(reason);}
+    static void Tick(){if(SessionState.GetInt(Key,0)!=1)return;try{if(EditorApplication.timeSinceStartup>SessionState.GetFloat(Key+"Deadline",0))throw new Exception("Kyle test timeout");if(!EditorApplication.isPlaying||!Dungeo2DGame.Instance)return;if(steps.Count==0)steps.Push(Check());for(int i=0;i<20&&steps.Count>0;i++){var top=steps.Peek();if(!top.MoveNext()){steps.Pop();if(steps.Count==0){SessionState.SetInt(Key,3);EditorApplication.isPlaying=false;return;}continue;}if(top.Current is IEnumerator nested){steps.Push(nested);continue;}return;}}catch(Exception e){Debug.LogException(e);SessionState.SetInt(Key,4);if(EditorApplication.isPlaying)EditorApplication.isPlaying=false;else EditorApplication.Exit(9);}}
+    static void Close(){while(chapter.DialogueOpen)chapter.AdvanceDialogue();}
+    static IEnumerator Prepare(){yield return null;game=Dungeo2DGame.Instance;chapter=game.LightForest;Require(chapter&&chapter.kyleAnimation,"Missing Kyle animation");game.PreviewInput=true;chapter.Automated=true;Close();chapter.enabled=false;foreach(var e in game.Enemies){e.Data.Damage(10000);e.SetSimulation(false);}game.Hero.transform.position=new Vector3(132.8f,-.052f,0);game.Hero.Body.position=game.Hero.transform.position;var point=chapter.Points.First(p=>p.kind==LightForestPoint2D.Kind.Kyle);Require(chapter.Interact(point),"Kyle interaction rejected");Close();Require(chapter.Choosing,"Choice absent");}
+    static IEnumerator Check(){
+        yield return Prepare();var seated=chapter.kyleArtwork.sprite;var scale=chapter.kyleArtwork.transform.localScale;Require(chapter.ResolveKyle(false),"Kill choice rejected");int pots=game.Hero.Data.Stats.Potions;Require(chapter.FateAnimationPlaying&&chapter.Blocking&&!game.Running&&!chapter.DialogueOpen,"Animation did not block gameplay before dialogue");Require(!chapter.ResolveKyle(false)&&pots==game.Hero.Data.Stats.Potions,"Repeated choice reward");chapter.ToggleJournal();Require(!chapter.JournalOpen,"Journal interrupted sequence");var poses=new HashSet<int>();float end=Time.time+.5f;while(Time.time<end){poses.Add(chapter.kyleAnimation.PoseIndex);yield return null;}
+        game.TogglePause();float elapsed=chapter.kyleAnimation.Elapsed;double pauseEnd=EditorApplication.timeSinceStartup+.3;while(EditorApplication.timeSinceStartup<pauseEnd)yield return null;Require(chapter.kyleAnimation.Elapsed==elapsed,"Animation continued during pause");game.TogglePause();end=Time.time+2;while(chapter.FateAnimationPlaying&&Time.time<end){poses.Add(chapter.kyleAnimation.PoseIndex);yield return null;}
+        Require(Enumerable.Range(0,4).All(poses.Contains),"Collapse poses skipped");Require(chapter.kyleAnimation.Finished&&chapter.kyleAnimation.PoseIndex==3&&chapter.DialogueOpen,"Missing final pose or outcome");Require(chapter.kyleArtwork.transform.localScale==scale,"Pose changed body scale");Require(CampaignChoices2D.Kyle==CampaignChoices2D.KyleFate.Killed&&!CampaignChoices2D.BronnWeaknessKnown,"Wrong story consequence");Close();Require(!chapter.Blocking&&game.Running,"Controls failed to resume");
+        var previous=game;game.Restart();while(Dungeo2DGame.Instance==previous || !Dungeo2DGame.Instance || !Dungeo2DGame.Instance.LightForest || Dungeo2DGame.Instance.LightForest.Points==null)yield return null;yield return Prepare();Require(chapter.kyleArtwork.sprite==seated&&!chapter.kyleAnimation.Finished,"Restart failed to reset appearance");Require(chapter.ResolveKyle(true),"Spare choice rejected");Require(!chapter.FateAnimationPlaying&&chapter.kyleArtwork.sprite==seated&&chapter.DialogueOpen&&CampaignChoices2D.BronnWeaknessKnown,"Spare unexpectedly animated or lost consequence");Close();
+        Debug.Log("DUNGEO_KYLE112_PASSED four_poses=true pause=true blocked_controls=true exactly_once=true outcome=true restart=true spare_unchanged=true");
+    }
+    static void Changed(PlayModeStateChange state){if(state!=PlayModeStateChange.EnteredEditMode)return;int result=SessionState.GetInt(Key,0);if(result!=3&&result!=4)return;bool clean=NativeActor.dh_active_handles()==0;Debug.Log("DUNGEO_KYLE112_NATIVE_CLEANUP "+clean);SessionState.SetInt(Key,0);EditorApplication.Exit(result==3&&clean?0:9);}
+}

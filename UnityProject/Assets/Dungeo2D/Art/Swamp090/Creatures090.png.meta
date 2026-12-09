@@ -1,0 +1,2782 @@
+fileFormatVersion: 2
+guid: 09f6c6ac801c444998e05d32b650ed1a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7378282313504672320
+    second: Creatures090_0
+  - first:
+      213: -7854414611051841907
+    second: Creatures090_1
+  - first:
+      213: 4338142437866484064
+    second: Creatures090_2
+  - first:
+      213: 5906399258067565149
+    second: Creatures090_3
+  - first:
+      213: 2267790844826495193
+    second: Creatures090_4
+  - first:
+      213: -8753226032908476727
+    second: Creatures090_5
+  - first:
+      213: 211215205637201028
+    second: Creatures090_6
+  - first:
+      213: 7725608981662292948
+    second: Creatures090_7
+  - first:
+      213: 7968151709865073586
+    second: Creatures090_8
+  - first:
+      213: -8200696981373909949
+    second: Creatures090_9
+  - first:
+      213: -8825495155583189676
+    second: Creatures090_10
+  - first:
+      213: -9103345421579070300
+    second: Creatures090_11
+  - first:
+      213: -396966730142962799
+    second: Creatures090_12
+  - first:
+      213: -1827595456066161391
+    second: Creatures090_13
+  - first:
+      213: 5164682773894391318
+    second: Creatures090_14
+  - first:
+      213: 5882139789688802482
+    second: Creatures090_15
+  - first:
+      213: 3167501947069807
+    second: Creatures090_16
+  - first:
+      213: -1608124245181637040
+    second: Creatures090_17
+  - first:
+      213: -1187572899809569529
+    second: Creatures090_18
+  - first:
+      213: 6501538174507701307
+    second: Creatures090_19
+  - first:
+      213: 471513186565432970
+    second: Creatures090_20
+  - first:
+      213: 6949238101261615598
+    second: Creatures090_21
+  - first:
+      213: -2252709934193039529
+    second: Creatures090_22
+  - first:
+      213: -8704092620981014605
+    second: Creatures090_23
+  - first:
+      213: 7167743995695072355
+    second: Creatures090_24
+  - first:
+      213: 7766928959379839809
+    second: Creatures090_25
+  - first:
+      213: 7004141650995109342
+    second: Creatures090_26
+  - first:
+      213: -5154046429719129066
+    second: Creatures090_27
+  - first:
+      213: -1891201748914499155
+    second: Creatures090_28
+  - first:
+      213: -9102120029137190806
+    second: Creatures090_29
+  - first:
+      213: -7538337178462306198
+    second: Creatures090_30
+  - first:
+      213: 2869278046295699858
+    second: Creatures090_31
+  - first:
+      213: 6995534513325151879
+    second: Creatures090_32
+  - first:
+      213: -836745347749824565
+    second: Creatures090_33
+  - first:
+      213: 350754716681697947
+    second: Creatures090_34
+  - first:
+      213: 4276647343475543591
+    second: Creatures090_35
+  - first:
+      213: 5947010118465845395
+    second: Creatures090_36
+  - first:
+      213: -6923016823583901338
+    second: Creatures090_37
+  - first:
+      213: 1116406706254211814
+    second: Creatures090_38
+  - first:
+      213: 9742626754005721
+    second: Creatures090_39
+  - first:
+      213: -3127578657997477391
+    second: Creatures090_40
+  - first:
+      213: -4814974221345281697
+    second: Creatures090_41
+  - first:
+      213: -3284719361752270746
+    second: Creatures090_42
+  - first:
+      213: 2609773335106110284
+    second: Creatures090_43
+  - first:
+      213: -7884573957244891517
+    second: Creatures090_44
+  - first:
+      213: 6950696183278325001
+    second: Creatures090_45
+  - first:
+      213: 8352491058114910511
+    second: Creatures090_46
+  - first:
+      213: -8023413766367590495
+    second: Creatures090_47
+  - first:
+      213: -1622424726546184668
+    second: Creatures090_48
+  - first:
+      213: -2447324285822729001
+    second: Creatures090_49
+  - first:
+      213: -5046589734014772861
+    second: Creatures090_50
+  - first:
+      213: 2613258937470832859
+    second: Creatures090_51
+  - first:
+      213: 6529664131718530992
+    second: Creatures090_52
+  - first:
+      213: 3733464092178101826
+    second: Creatures090_53
+  - first:
+      213: 6637454199797751192
+    second: Creatures090_54
+  - first:
+      213: 1720073784972080315
+    second: Creatures090_55
+  - first:
+      213: 7885109219380129586
+    second: Creatures090_56
+  - first:
+      213: -4297364489223062377
+    second: Creatures090_57
+  - first:
+      213: 6217397146783708579
+    second: Creatures090_58
+  - first:
+      213: -1242571404905949761
+    second: Creatures090_59
+  - first:
+      213: -161750445501988020
+    second: Creatures090_60
+  - first:
+      213: 6903740923378806952
+    second: Creatures090_61
+  - first:
+      213: -8788740143701725489
+    second: Creatures090_62
+  - first:
+      213: 404961229051527889
+    second: Creatures090_63
+  - first:
+      213: 6557967035595998856
+    second: Creatures090_64
+  - first:
+      213: 1182933003447034963
+    second: Creatures090_65
+  - first:
+      213: 1883313568724873463
+    second: Creatures090_66
+  - first:
+      213: -1796731449678575623
+    second: Creatures090_67
+  - first:
+      213: -6599525745117514385
+    second: Creatures090_68
+  - first:
+      213: 1926614737909779770
+    second: Creatures090_69
+  - first:
+      213: 6661490281073855400
+    second: Creatures090_70
+  - first:
+      213: 6155704793883513931
+    second: Creatures090_71
+  - first:
+      213: -5908358328750683162
+    second: Creatures090_72
+  - first:
+      213: -1552816089907311681
+    second: Creatures090_73
+  - first:
+      213: -3963388080615996962
+    second: Creatures090_74
+  - first:
+      213: -5209361229247857704
+    second: Creatures090_75
+  - first:
+      213: -7628890351891890734
+    second: Creatures090_76
+  - first:
+      213: -7231086859450255525
+    second: Creatures090_77
+  - first:
+      213: 5062747574060141759
+    second: Creatures090_78
+  - first:
+      213: 1335560454918706744
+    second: Creatures090_79
+  - first:
+      213: -2343681788511386776
+    second: Creatures090_80
+  - first:
+      213: -1636715996526971264
+    second: Creatures090_81
+  - first:
+      213: -2495703346809591751
+    second: Creatures090_82
+  - first:
+      213: 6226991830985014889
+    second: Creatures090_83
+  - first:
+      213: -6362611970926468436
+    second: Creatures090_84
+  - first:
+      213: -7753636596862886802
+    second: Creatures090_85
+  - first:
+      213: -2538709051092087502
+    second: Creatures090_86
+  - first:
+      213: -6496084716592294090
+    second: Creatures090_87
+  - first:
+      213: 413629241018425223
+    second: Creatures090_88
+  - first:
+      213: 4686554290319974347
+    second: Creatures090_89
+  - first:
+      213: 2845521233579078595
+    second: Creatures090_90
+  - first:
+      213: 6655679260648421372
+    second: Creatures090_91
+  - first:
+      213: -7111426835039313777
+    second: Creatures090_92
+  - first:
+      213: 4584893301538569731
+    second: Creatures090_93
+  - first:
+      213: 3447073508831911177
+    second: Creatures090_94
+  - first:
+      213: -9006391946942640220
+    second: Creatures090_95
+  - first:
+      213: 1465275586666946953
+    second: Creatures090_96
+  - first:
+      213: -8603260648041548088
+    second: Creatures090_97
+  - first:
+      213: -945395797421014595
+    second: Creatures090_98
+  - first:
+      213: 2562784170903131917
+    second: Creatures090_99
+  - first:
+      213: 1798854568342073759
+    second: Creatures090_100
+  - first:
+      213: -7793590567825304293
+    second: Creatures090_101
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Creatures090_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 857
+        width: 69
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a4efc1cace46660800000000000000
+      internalID: 7378282313504672320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_1
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 978
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86fd9596838ff290800000000000000
+      internalID: -7854414611051841907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_2
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 943
+        width: 77
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0613412109d243c30800000000000000
+      internalID: 4338142437866484064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_3
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1012
+        width: 31
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a7fbee4deb7f150800000000000000
+      internalID: 5906399258067565149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_4
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1005
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d824c212cfc87f10800000000000000
+      internalID: 2267790844826495193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_5
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 983
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ced9c5bc4b468680800000000000000
+      internalID: -8753226032908476727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_6
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 921
+        width: 107
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c9a274c136ee200800000000000000
+      internalID: 211215205637201028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_7
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 949
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db5c81df60e63b60800000000000000
+      internalID: 7725608981662292948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_8
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 407
+        width: 375
+        height: 599
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bbdde653cf849e60800000000000000
+      internalID: 7968151709865073586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_9
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 977
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344079a6b85413e80800000000000000
+      internalID: -8200696981373909949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_10
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 996
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d788c5aea858580800000000000000
+      internalID: -8825495155583189676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_11
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 937
+        width: 53
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4d917129b6aa180800000000000000
+      internalID: -9103345421579070300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_12
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 889
+        width: 137
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b2e26bcd0bd7af0800000000000000
+      internalID: -396966730142962799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_13
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 951
+        width: 53
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115fe00ad9313a6e0800000000000000
+      internalID: -1827595456066161391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_14
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 939
+        width: 69
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616ed838e93aca740800000000000000
+      internalID: 5164682773894391318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_15
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 980
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc879b49fe81a150800000000000000
+      internalID: 5882139789688802482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_16
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 915
+        width: 31
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65616483d04b0000800000000000000
+      internalID: 3167501947069807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_17
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 962
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e514be48bcea9e0800000000000000
+      internalID: -1608124245181637040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_18
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 965
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70558f95db4e48fe0800000000000000
+      internalID: -1187572899809569529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_19
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 775
+        width: 261
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b345c29e58a1a3a50800000000000000
+      internalID: 6501538174507701307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_20
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 943
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a862528beb62b8600800000000000000
+      internalID: 471513186565432970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_21
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 959
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee10f450c37a07060800000000000000
+      internalID: 6949238101261615598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_22
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 910
+        width: 44
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7572e6e0044ccb0e0800000000000000
+      internalID: -2252709934193039529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_23
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 921
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bfe352a0e9d43780800000000000000
+      internalID: -8704092620981014605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_24
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 961
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36408501031f87360800000000000000
+      internalID: 7167743995695072355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_25
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 931
+        width: 13
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b9783dcbca9cb60800000000000000
+      internalID: 7766928959379839809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_26
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 927
+        width: 43
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddd418d8b5b33160800000000000000
+      internalID: 7004141650995109342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_27
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 451
+        width: 301
+        height: 499
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61498b854162978b0800000000000000
+      internalID: -5154046429719129066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_28
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 941
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da19a55870a11c5e0800000000000000
+      internalID: -1891201748914499155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_29
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 947
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a604f400f06cea180800000000000000
+      internalID: -9102120029137190806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_30
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 877
+        width: 53
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6042a8a642726790800000000000000
+      internalID: -7538337178462306198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_31
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 855
+        width: 43
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29138475e29b1d720800000000000000
+      internalID: 2869278046295699858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_32
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 903
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7861bb07391251160800000000000000
+      internalID: 6995534513325151879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_33
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 516
+        width: 483
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc739eb1a884364f0800000000000000
+      internalID: -836745347749824565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_34
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 919
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9afa137e812ed400800000000000000
+      internalID: 350754716681697947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_35
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 911
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e4a79a914b95b30800000000000000
+      internalID: 4276647343475543591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_36
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 866
+        width: 15
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3987fc2b136088250800000000000000
+      internalID: 5947010118465845395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_37
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 875
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6697a30f0e08cef90800000000000000
+      internalID: -6923016823583901338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_38
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 864
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea652ffbf54e7f00800000000000000
+      internalID: 1116406706254211814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_39
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 894
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da0ade0edc922000800000000000000
+      internalID: 9742626754005721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_40
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 881
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9a7faf7cb9894d0800000000000000
+      internalID: -3127578657997477391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_41
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 857
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f592d0ed476cd2db0800000000000000
+      internalID: -4814974221345281697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_42
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 871
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66878e7c4255a62d0800000000000000
+      internalID: -3284719361752270746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_43
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 853
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4349476507c73420800000000000000
+      internalID: 2609773335106110284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_44
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 845
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e4f1992cd549290800000000000000
+      internalID: -7884573957244891517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_45
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 779
+        width: 35
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90dc7f13a55d57060800000000000000
+      internalID: 6950696183278325001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_46
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 813
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29d09c2d520ae370800000000000000
+      internalID: 8352491058114910511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_47
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 831
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a74ea970bb17a090800000000000000
+      internalID: -8023413766367590495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_48
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 821
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4268763ae4dfb79e0800000000000000
+      internalID: -1622424726546184668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_49
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 737
+        width: 87
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4895d478b590ed0800000000000000
+      internalID: -2447324285822729001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_50
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 828
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3899ae8ff59e6f9b0800000000000000
+      internalID: -5046589734014772861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_51
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 801
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd050127829244420800000000000000
+      internalID: 2613258937470832859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_52
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 515
+        width: 362
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b741b1aee60e9a50800000000000000
+      internalID: 6529664131718530992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_53
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 775
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246b3f3afcdefc330800000000000000
+      internalID: 3733464092178101826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_54
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 765
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d9edf8d69fc1c50800000000000000
+      internalID: 6637454199797751192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_55
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 716
+        width: 59
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb4f8bc7efdeed710800000000000000
+      internalID: 1720073784972080315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_56
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 713
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f6f44de098d6d60800000000000000
+      internalID: 7885109219380129586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_57
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 671
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c3b75f3c1bc54c0800000000000000
+      internalID: -4297364489223062377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_58
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 590
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5f19983c1a84650800000000000000
+      internalID: 6217397146783708579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_59
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 580
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5d58204ef71cee0800000000000000
+      internalID: -1242571404905949761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_60
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 577
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43c799a3d851cdf0800000000000000
+      internalID: -161750445501988020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_61
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 581
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0325fcac30fcf50800000000000000
+      internalID: 6903740923378806952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_62
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 559
+        width: 34
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce617f676f180680800000000000000
+      internalID: -8788740143701725489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_63
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 571
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d20c6d9716be9500800000000000000
+      internalID: 404961229051527889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_64
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 577
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886cb65f544920b50800000000000000
+      internalID: 6557967035595998856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_65
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 577
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354eb879c4f9a6010800000000000000
+      internalID: 1182933003447034963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_66
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 561
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0f48866bfd22a10800000000000000
+      internalID: 1883313568724873463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_67
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 541
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7c229144ab017e0800000000000000
+      internalID: -1796731449678575623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_68
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 561
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65b934fc46c964a0800000000000000
+      internalID: -6599525745117514385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_69
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 549
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d052085e5bcba10800000000000000
+      internalID: 1926614737909779770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_70
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 549
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8abcf16dd1e527c50800000000000000
+      internalID: 6661490281073855400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_71
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 549
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44989d45e47d6550800000000000000
+      internalID: 6155704793883513931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_72
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 545
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb4811676b410ea0800000000000000
+      internalID: -5908358328750683162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_73
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 543
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb409f4ef9437ae0800000000000000
+      internalID: -1552816089907311681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_74
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 541
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1cdd32a873ff8c0800000000000000
+      internalID: -3963388080615996962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_75
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 541
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db3df7ff81a4b7b0800000000000000
+      internalID: -5209361229247857704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_76
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 529
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd341105acb02690800000000000000
+      internalID: -7628890351891890734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_77
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 521
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57f87230d406ab90800000000000000
+      internalID: -7231086859450255525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_78
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 513
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc4353581e724640800000000000000
+      internalID: 5062747574060141759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_79
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 534
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8361d7b582dd88210800000000000000
+      internalID: 1335560454918706744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_80
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 507
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8630a39a4d1997fd0800000000000000
+      internalID: -2343681788511386776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_81
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 518
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0867fcc09773949e0800000000000000
+      internalID: -1636715996526971264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_82
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 516
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93829a4670b7d5dd0800000000000000
+      internalID: -2495703346809591751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_83
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 508
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96efe190418ba6650800000000000000
+      internalID: 6226991830985014889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_84
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 499
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2a74d7f1673b7a0800000000000000
+      internalID: -6362611970926468436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_85
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 0
+        width: 794
+        height: 520
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6cd48e789c856490800000000000000
+      internalID: -7753636596862886802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_86
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 519
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d46959191b4ccd0800000000000000
+      internalID: -2538709051092087502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_87
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 471
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6371ca43e5549d5a0800000000000000
+      internalID: -6496084716592294090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_88
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 495
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f1e9b6a918db500800000000000000
+      internalID: 413629241018425223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_89
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 491
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcfda1feb4cf90140800000000000000
+      internalID: 4686554290319974347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_90
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 467
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3ff485c725d7720800000000000000
+      internalID: 2845521233579078595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_91
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 443
+        width: 27
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf732e53609bd5c50800000000000000
+      internalID: 6655679260648421372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_92
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 18
+        width: 347
+        height: 434
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f802d43b8f22f4d90800000000000000
+      internalID: -7111426835039313777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_93
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 438
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e364b7a20d0af30800000000000000
+      internalID: 4584893301538569731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_94
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 0
+        width: 403
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90dd598c71776df20800000000000000
+      internalID: 3447073508831911177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_95
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 393
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af8b8efd3ed20380800000000000000
+      internalID: -9006391946942640220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_96
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 353
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981e559f164b55410800000000000000
+      internalID: 1465275586666946953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_97
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 239
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6f26bc5041b9880800000000000000
+      internalID: -8603260648041548088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_98
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 142
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1c29af78741e2f0800000000000000
+      internalID: -945395797421014595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_99
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 71
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07dcae00a6d09320800000000000000
+      internalID: 2562784170903131917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_100
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 55
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f913e9cf2b0d6f810800000000000000
+      internalID: 1798854568342073759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creatures090_101
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 50
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1510f7bbaa97d390800000000000000
+      internalID: -7793590567825304293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Creatures090_0: 7378282313504672320
+      Creatures090_1: -7854414611051841907
+      Creatures090_10: -8825495155583189676
+      Creatures090_100: 1798854568342073759
+      Creatures090_101: -7793590567825304293
+      Creatures090_11: -9103345421579070300
+      Creatures090_12: -396966730142962799
+      Creatures090_13: -1827595456066161391
+      Creatures090_14: 5164682773894391318
+      Creatures090_15: 5882139789688802482
+      Creatures090_16: 3167501947069807
+      Creatures090_17: -1608124245181637040
+      Creatures090_18: -1187572899809569529
+      Creatures090_19: 6501538174507701307
+      Creatures090_2: 4338142437866484064
+      Creatures090_20: 471513186565432970
+      Creatures090_21: 6949238101261615598
+      Creatures090_22: -2252709934193039529
+      Creatures090_23: -8704092620981014605
+      Creatures090_24: 7167743995695072355
+      Creatures090_25: 7766928959379839809
+      Creatures090_26: 7004141650995109342
+      Creatures090_27: -5154046429719129066
+      Creatures090_28: -1891201748914499155
+      Creatures090_29: -9102120029137190806
+      Creatures090_3: 5906399258067565149
+      Creatures090_30: -7538337178462306198
+      Creatures090_31: 2869278046295699858
+      Creatures090_32: 6995534513325151879
+      Creatures090_33: -836745347749824565
+      Creatures090_34: 350754716681697947
+      Creatures090_35: 4276647343475543591
+      Creatures090_36: 5947010118465845395
+      Creatures090_37: -6923016823583901338
+      Creatures090_38: 1116406706254211814
+      Creatures090_39: 9742626754005721
+      Creatures090_4: 2267790844826495193
+      Creatures090_40: -3127578657997477391
+      Creatures090_41: -4814974221345281697
+      Creatures090_42: -3284719361752270746
+      Creatures090_43: 2609773335106110284
+      Creatures090_44: -7884573957244891517
+      Creatures090_45: 6950696183278325001
+      Creatures090_46: 8352491058114910511
+      Creatures090_47: -8023413766367590495
+      Creatures090_48: -1622424726546184668
+      Creatures090_49: -2447324285822729001
+      Creatures090_5: -8753226032908476727
+      Creatures090_50: -5046589734014772861
+      Creatures090_51: 2613258937470832859
+      Creatures090_52: 6529664131718530992
+      Creatures090_53: 3733464092178101826
+      Creatures090_54: 6637454199797751192
+      Creatures090_55: 1720073784972080315
+      Creatures090_56: 7885109219380129586
+      Creatures090_57: -4297364489223062377
+      Creatures090_58: 6217397146783708579
+      Creatures090_59: -1242571404905949761
+      Creatures090_6: 211215205637201028
+      Creatures090_60: -161750445501988020
+      Creatures090_61: 6903740923378806952
+      Creatures090_62: -8788740143701725489
+      Creatures090_63: 404961229051527889
+      Creatures090_64: 6557967035595998856
+      Creatures090_65: 1182933003447034963
+      Creatures090_66: 1883313568724873463
+      Creatures090_67: -1796731449678575623
+      Creatures090_68: -6599525745117514385
+      Creatures090_69: 1926614737909779770
+      Creatures090_7: 7725608981662292948
+      Creatures090_70: 6661490281073855400
+      Creatures090_71: 6155704793883513931
+      Creatures090_72: -5908358328750683162
+      Creatures090_73: -1552816089907311681
+      Creatures090_74: -3963388080615996962
+      Creatures090_75: -5209361229247857704
+      Creatures090_76: -7628890351891890734
+      Creatures090_77: -7231086859450255525
+      Creatures090_78: 5062747574060141759
+      Creatures090_79: 1335560454918706744
+      Creatures090_8: 7968151709865073586
+      Creatures090_80: -2343681788511386776
+      Creatures090_81: -1636715996526971264
+      Creatures090_82: -2495703346809591751
+      Creatures090_83: 6226991830985014889
+      Creatures090_84: -6362611970926468436
+      Creatures090_85: -7753636596862886802
+      Creatures090_86: -2538709051092087502
+      Creatures090_87: -6496084716592294090
+      Creatures090_88: 413629241018425223
+      Creatures090_89: 4686554290319974347
+      Creatures090_9: -8200696981373909949
+      Creatures090_90: 2845521233579078595
+      Creatures090_91: 6655679260648421372
+      Creatures090_92: -7111426835039313777
+      Creatures090_93: 4584893301538569731
+      Creatures090_94: 3447073508831911177
+      Creatures090_95: -9006391946942640220
+      Creatures090_96: 1465275586666946953
+      Creatures090_97: -8603260648041548088
+      Creatures090_98: -945395797421014595
+      Creatures090_99: 2562784170903131917
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
